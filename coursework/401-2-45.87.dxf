@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461385.059537037
+2461385.0704282406
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461385.059537037
+2461385.0704282406
   9
 $TDUUPDATE
  40
@@ -549,7 +549,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-F8E
+10E5
   9
 $SURFTAB1
  70
@@ -801,7 +801,7 @@ $SHADEDIF
   9
 $TILEMODE
  70
-1
+0
   9
 $MAXACTVP
  70
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{53A26F76-21E7-4458-A910-F8F254C954B5}
+{17781C2F-9BC4-4F15-8A07-DC2E57EF238E}
   9
 $VERSIONGUID
   2
-{6B786861-5C61-4242-BDE5-1EDF1ABFB5B4}
+{29C0B22A-07F5-44BE-8971-C260954A5ECF}
   9
 $EXTNAMES
 290
@@ -1373,7 +1373,7 @@ AcDbSymbolTable
   0
 VPORT
   5
-F8A
+10E1
 330
 8
 100
@@ -1393,7 +1393,7 @@ AcDbViewportTableRecord
  21
 1.0
  12
-42050.0
+686050.0
  22
 29700.0
  13
@@ -2321,7 +2321,7 @@ LAYER
 100
 AcDbSymbolTable
  70
-19
+23
   0
 LAYER
   5
@@ -2790,6 +2790,110 @@ Continuous
 0
 370
 0
+390
+13
+347
+21
+  0
+LAYER
+  5
+DE2
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Настил
+ 70
+0
+ 62
+7
+420
+4218732
+  6
+Continuous
+370
+35
+390
+13
+347
+21
+  0
+LAYER
+  5
+DE3
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Ригели
+ 70
+0
+ 62
+7
+420
+1991273
+  6
+Continuous
+370
+35
+390
+13
+347
+21
+  0
+LAYER
+  5
+DE4
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Водосбор
+ 70
+0
+ 62
+7
+420
+1470364
+  6
+Continuous
+370
+35
+390
+13
+347
+21
+  0
+LAYER
+  5
+DE5
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Конёк
+ 70
+0
+ 62
+7
+420
+9786406
+  6
+Continuous
+370
+35
 390
 13
 347
@@ -3651,7 +3755,7 @@ ACAD
   0
 APPID
   5
-F8B
+10E2
 330
 3
 100
@@ -3665,7 +3769,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-F8C
+10E3
 330
 3
 100
@@ -5505,7 +5609,7 @@ BLOCK_RECORD
 100
 AcDbSymbolTable
  70
-42
+50
   0
 BLOCK_RECORD
   5
@@ -5520,26 +5624,6 @@ AcDbBlockTableRecord
 *Model_Space
 340
 1A
- 70
-0
-280
-1
-281
-0
-  0
-BLOCK_RECORD
-  5
-1B
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-*Paper_Space
-340
-1E
  70
 0
 280
@@ -6169,7 +6253,7 @@ D16
   0
 BLOCK_RECORD
   5
-DED
+DF1
 330
 9
 100
@@ -6179,7 +6263,7 @@ AcDbBlockTableRecord
   2
 *Paper_Space5
 340
-DF0
+DF4
  70
 0
 280
@@ -6189,7 +6273,7 @@ DF0
   0
 BLOCK_RECORD
   5
-E1F
+E66
 330
 9
 100
@@ -6209,7 +6293,7 @@ AcDbBlockTableRecord
   0
 BLOCK_RECORD
   5
-E2E
+E75
 330
 9
 100
@@ -6229,27 +6313,7 @@ AcDbBlockTableRecord
   0
 BLOCK_RECORD
   5
-E71
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-*Paper_Space6
-340
-E74
- 70
-0
-280
-1
-281
-0
-  0
-BLOCK_RECORD
-  5
-EA3
+E84
 330
 9
 100
@@ -6269,7 +6333,7 @@ AcDbBlockTableRecord
   0
 BLOCK_RECORD
   5
-EB2
+E93
 330
 9
 100
@@ -6289,27 +6353,7 @@ AcDbBlockTableRecord
   0
 BLOCK_RECORD
   5
-EF5
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-*Paper_Space7
-340
-EF8
- 70
-0
-280
-1
-281
-0
-  0
-BLOCK_RECORD
-  5
-F27
+EA2
 330
 9
 100
@@ -6329,7 +6373,7 @@ AcDbBlockTableRecord
   0
 BLOCK_RECORD
   5
-F36
+F1F
 330
 9
 100
@@ -6340,6 +6384,226 @@ AcDbBlockTableRecord
 *D28
 340
 0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+F2E
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D29
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+F3D
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D30
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+F4C
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D31
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+F5B
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D32
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+FCF
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D33
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+FDE
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D34
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+104C
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space7
+340
+104F
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+107E
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D35
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+108D
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D36
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+F9D
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+340
+FA0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1B
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space6
+340
+1E
  70
 0
 280
@@ -6386,44 +6650,6 @@ ENDBLK
 19
 330
 17
-100
-AcDbEntity
-  8
-0
-100
-AcDbBlockEnd
-  0
-BLOCK
-  5
-1C
-330
-1B
-100
-AcDbEntity
-  8
-0
-100
-AcDbBlockBegin
-  2
-*Paper_Space
- 70
-0
- 10
-0.0
- 20
-0.0
- 30
-0.0
-  3
-*Paper_Space
-  1
-
-  0
-ENDBLK
-  5
-1D
-330
-1B
 100
 AcDbEntity
   8
@@ -13217,9 +13443,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-DEE
+DF2
 330
-DED
+DF1
 100
 AcDbEntity
   8
@@ -13243,9 +13469,9 @@ AcDbBlockBegin
   0
 VIEWPORT
   5
-DF1
+DF5
 330
-DED
+DF1
 100
 AcDbEntity
  67
@@ -13347,9 +13573,9 @@ AcDbViewport
   0
 VIEWPORT
   5
-DF2
+DF6
 330
-DED
+DF1
 100
 AcDbEntity
  67
@@ -13451,9 +13677,9 @@ AcDbViewport
   0
 ENDBLK
   5
-DEF
+DF3
 330
-DED
+DF1
 100
 AcDbEntity
   8
@@ -13463,9 +13689,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-E20
+E67
 330
-E1F
+E66
 100
 AcDbEntity
   8
@@ -13489,9 +13715,9 @@ AcDbBlockBegin
   0
 LINE
   5
-E22
+E69
 330
-E1F
+E66
 100
 AcDbEntity
   8
@@ -13499,23 +13725,23 @@ AcDbEntity
 100
 AcDbLine
  10
-560500.0
+562300.0
  20
-17920.0
+32020.0
  30
 0.0
  11
-560500.0
+562300.0
  21
-15830.0
+29660.0
  31
 0.0
   0
 LINE
   5
-E23
+E6A
 330
-E1F
+E66
 100
 AcDbEntity
   8
@@ -13523,23 +13749,23 @@ AcDbEntity
 100
 AcDbLine
  10
-596500.0
+580300.0
  20
-17920.0
+32020.0
  30
 0.0
  11
-596500.0
+580300.0
  21
-15830.0
+29660.0
  31
 0.0
   0
 INSERT
   5
-E24
+E6B
 330
-E1F
+E66
 100
 AcDbEntity
   8
@@ -13549,9 +13775,9 @@ AcDbBlockReference
   2
 _OBLIQUE
  10
-560500.0
+562300.0
  20
-15970.0
+29800.0
  30
 0.0
  41
@@ -13561,9 +13787,9 @@ _OBLIQUE
   0
 INSERT
   5
-E26
+E6D
 330
-E1F
+E66
 100
 AcDbEntity
   8
@@ -13573,9 +13799,9 @@ AcDbBlockReference
   2
 _OBLIQUE
  10
-596500.0
+580300.0
  20
-15970.0
+29800.0
  30
 0.0
  41
@@ -13585,9 +13811,9 @@ _OBLIQUE
   0
 LINE
   5
-E28
+E6F
 330
-E1F
+E66
 100
 AcDbEntity
   8
@@ -13595,23 +13821,23 @@ AcDbEntity
 100
 AcDbLine
  10
-560500.0
+562300.0
  20
-15970.0
+29800.0
  30
 0.0
  11
-596500.0
+580300.0
  21
-15970.0
+29800.0
  31
 0.0
   0
 MTEXT
   5
-E29
+E70
 330
-E1F
+E66
 100
 AcDbEntity
   8
@@ -13619,9 +13845,9 @@ AcDbEntity
 100
 AcDbMText
  10
-578500.0
+571300.0
  20
-16215.0
+30045.0
  30
 0.0
  40
@@ -13629,15 +13855,15 @@ AcDbMText
  71
 5
   1
-36000
+18000
   7
 Основной
   0
 POINT
   5
-E2A
+E71
 330
-E1F
+E66
 100
 AcDbEntity
   8
@@ -13645,543 +13871,53 @@ Defpoints
 100
 AcDbPoint
  10
-560500.0
+562300.0
  20
-15970.0
+29800.0
  30
 0.0
   0
 POINT
-  5
-E2B
-330
-E1F
-100
-AcDbEntity
-  8
-Defpoints
-100
-AcDbPoint
- 10
-560500.0
- 20
-18000.0
- 30
-0.0
-  0
-POINT
-  5
-E2C
-330
-E1F
-100
-AcDbEntity
-  8
-Defpoints
-100
-AcDbPoint
- 10
-596500.0
- 20
-18000.0
- 30
-0.0
-  0
-ENDBLK
-  5
-E21
-330
-E1F
-100
-AcDbEntity
-  8
-0
-100
-AcDbBlockEnd
-  0
-BLOCK
-  5
-E2F
-330
-E2E
-100
-AcDbEntity
-  8
-0
-100
-AcDbBlockBegin
-  2
-*D24
- 70
-1
- 10
-0.0
- 20
-0.0
- 30
-0.0
-  3
-*D24
-  1
-
-  0
-LINE
-  5
-E31
-330
-E2E
-100
-AcDbEntity
-  8
-0
-100
-AcDbLine
- 10
-560420.0
- 20
-18000.0
- 30
-0.0
- 11
-556110.0
- 21
-18000.0
- 31
-0.0
-  0
-LINE
-  5
-E32
-330
-E2E
-100
-AcDbEntity
-  8
-0
-100
-AcDbLine
- 10
-560420.0
- 20
-42400.0
- 30
-0.0
- 11
-556110.0
- 21
-42400.0
- 31
-0.0
-  0
-INSERT
-  5
-E33
-330
-E2E
-100
-AcDbEntity
-  8
-Размеры
-100
-AcDbBlockReference
-  2
-_OBLIQUE
- 10
-556250.0
- 20
-18000.0
- 30
-0.0
- 41
-260.0
- 42
-260.0
- 50
-90.0
-  0
-INSERT
-  5
-E35
-330
-E2E
-100
-AcDbEntity
-  8
-Размеры
-100
-AcDbBlockReference
-  2
-_OBLIQUE
- 10
-556250.0
- 20
-42400.0
- 30
-0.0
- 41
-260.0
- 42
-260.0
- 50
-90.0
-  0
-LINE
-  5
-E37
-330
-E2E
-100
-AcDbEntity
-  8
-0
-100
-AcDbLine
- 10
-556250.0
- 20
-18000.0
- 30
-0.0
- 11
-556250.0
- 21
-42400.0
- 31
-0.0
-  0
-MTEXT
-  5
-E38
-330
-E2E
-100
-AcDbEntity
-  8
-Размеры
-100
-AcDbMText
- 10
-556005.0
- 20
-30200.0
- 30
-0.0
- 40
-320.0
- 71
-5
-  1
-24400
-  7
-Основной
- 50
-90.0
-  0
-POINT
-  5
-E39
-330
-E2E
-100
-AcDbEntity
-  8
-Defpoints
-100
-AcDbPoint
- 10
-556250.0
- 20
-18000.0
- 30
-0.0
-  0
-POINT
-  5
-E3A
-330
-E2E
-100
-AcDbEntity
-  8
-Defpoints
-100
-AcDbPoint
- 10
-560500.0
- 20
-18000.0
- 30
-0.0
-  0
-POINT
-  5
-E3B
-330
-E2E
-100
-AcDbEntity
-  8
-Defpoints
-100
-AcDbPoint
- 10
-560500.0
- 20
-42400.0
- 30
-0.0
-  0
-ENDBLK
-  5
-E30
-330
-E2E
-100
-AcDbEntity
-  8
-0
-100
-AcDbBlockEnd
-  0
-BLOCK
   5
 E72
 330
-E71
+E66
 100
 AcDbEntity
   8
-0
+Defpoints
 100
-AcDbBlockBegin
-  2
-*Paper_Space6
- 70
-0
+AcDbPoint
  10
-0.0
+562300.0
  20
-0.0
+32100.0
  30
 0.0
-  3
-*Paper_Space6
-  1
-
   0
-VIEWPORT
-  5
-E75
-330
-E71
-100
-AcDbEntity
- 67
-1
-  8
-VIEWPORTS
-100
-AcDbViewport
- 10
-420.5
- 20
-297.0
- 30
-0.0
- 40
-925.1
- 41
-653.4000000000001
- 68
-1
- 69
-1
- 12
-420.5
- 22
-297.0
- 13
-0.0
- 23
-0.0
- 14
-10.0
- 24
-10.0
- 15
-10.0
- 25
-10.0
- 16
-0.0
- 26
-0.0
- 36
-1.0
- 17
-0.0
- 27
-0.0
- 37
-0.0
- 42
-50.0
- 43
-0.0
- 44
-0.0
- 45
-653.4000000000001
- 50
-0.0
- 51
-0.0
- 72
-100
- 90
-557088
-  1
-
-281
-0
- 71
-0
- 74
-0
-110
-0.0
-120
-0.0
-130
-0.0
-111
-1.0
-121
-0.0
-131
-0.0
-112
-0.0
-122
-1.0
-132
-0.0
- 79
-0
-146
-0.0
-282
-0
-  0
-VIEWPORT
-  5
-E76
-330
-E71
-100
-AcDbEntity
- 67
-1
-  8
-Видовые_экраны
-100
-AcDbViewport
- 10
-420.5
- 20
-297.0
- 30
-0.0
- 40
-839.0
- 41
-592.0
- 68
-2
- 69
-3
- 12
-686050.0
- 22
-29700.0
- 13
-0.0
- 23
-0.0
- 14
-10.0
- 24
-10.0
- 15
-10.0
- 25
-10.0
- 16
-0.0
- 26
-0.0
- 36
-1.0
- 17
-0.0
- 27
-0.0
- 37
-0.0
- 42
-50.0
- 43
-0.0
- 44
-0.0
- 45
-59200.0
- 50
-0.0
- 51
-0.0
- 72
-100
- 90
-16384
-  1
-
-281
-0
- 71
-0
- 74
-0
-110
-0.0
-120
-0.0
-130
-0.0
-111
-1.0
-121
-0.0
-131
-0.0
-112
-0.0
-122
-1.0
-132
-0.0
- 79
-0
-146
-0.0
-282
-0
-  0
-ENDBLK
+POINT
   5
 E73
 330
-E71
+E66
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+580300.0
+ 20
+32100.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+E68
+330
+E66
 100
 AcDbEntity
   8
@@ -14191,9 +13927,247 @@ AcDbBlockEnd
   0
 BLOCK
   5
-EA4
+E76
 330
-EA3
+E75
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D24
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D24
+  1
+
+  0
+LINE
+  5
+E78
+330
+E75
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+562300.0
+ 20
+32020.0
+ 30
+0.0
+ 11
+562300.0
+ 21
+30860.0
+ 31
+0.0
+  0
+LINE
+  5
+E79
+330
+E75
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+568300.0
+ 20
+32020.0
+ 30
+0.0
+ 11
+568300.0
+ 21
+30860.0
+ 31
+0.0
+  0
+INSERT
+  5
+E7A
+330
+E75
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+562300.0
+ 20
+31000.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+  0
+INSERT
+  5
+E7C
+330
+E75
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+568300.0
+ 20
+31000.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+  0
+LINE
+  5
+E7E
+330
+E75
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+562300.0
+ 20
+31000.0
+ 30
+0.0
+ 11
+568300.0
+ 21
+31000.0
+ 31
+0.0
+  0
+MTEXT
+  5
+E7F
+330
+E75
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbMText
+ 10
+565300.0
+ 20
+31245.0
+ 30
+0.0
+ 40
+320.0
+ 71
+5
+  1
+6000
+  7
+Основной
+  0
+POINT
+  5
+E80
+330
+E75
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+562300.0
+ 20
+31000.0
+ 30
+0.0
+  0
+POINT
+  5
+E81
+330
+E75
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+562300.0
+ 20
+32100.0
+ 30
+0.0
+  0
+POINT
+  5
+E82
+330
+E75
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+568300.0
+ 20
+32100.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+E77
+330
+E75
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+E85
+330
+E84
 100
 AcDbEntity
   8
@@ -14214,12 +14188,512 @@ AcDbBlockBegin
 *D25
   1
 
+  0
+LINE
+  5
+E87
+330
+E84
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+568300.0
+ 20
+32020.0
+ 30
+0.0
+ 11
+568300.0
+ 21
+30860.0
+ 31
+0.0
+  0
+LINE
+  5
+E88
+330
+E84
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+574300.0
+ 20
+32020.0
+ 30
+0.0
+ 11
+574300.0
+ 21
+30860.0
+ 31
+0.0
+  0
+INSERT
+  5
+E89
+330
+E84
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+568300.0
+ 20
+31000.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+  0
+INSERT
+  5
+E8B
+330
+E84
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+574300.0
+ 20
+31000.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+  0
+LINE
+  5
+E8D
+330
+E84
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+568300.0
+ 20
+31000.0
+ 30
+0.0
+ 11
+574300.0
+ 21
+31000.0
+ 31
+0.0
+  0
+MTEXT
+  5
+E8E
+330
+E84
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbMText
+ 10
+571300.0
+ 20
+31245.0
+ 30
+0.0
+ 40
+320.0
+ 71
+5
+  1
+6000
+  7
+Основной
+  0
+POINT
+  5
+E8F
+330
+E84
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+568300.0
+ 20
+31000.0
+ 30
+0.0
+  0
+POINT
+  5
+E90
+330
+E84
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+568300.0
+ 20
+32100.0
+ 30
+0.0
+  0
+POINT
+  5
+E91
+330
+E84
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+574300.0
+ 20
+32100.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+E86
+330
+E84
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+E94
+330
+E93
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D26
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D26
+  1
+
+  0
+LINE
+  5
+E96
+330
+E93
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+574300.0
+ 20
+32020.0
+ 30
+0.0
+ 11
+574300.0
+ 21
+30860.0
+ 31
+0.0
+  0
+LINE
+  5
+E97
+330
+E93
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+580300.0
+ 20
+32020.0
+ 30
+0.0
+ 11
+580300.0
+ 21
+30860.0
+ 31
+0.0
+  0
+INSERT
+  5
+E98
+330
+E93
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+574300.0
+ 20
+31000.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+  0
+INSERT
+  5
+E9A
+330
+E93
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+580300.0
+ 20
+31000.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+  0
+LINE
+  5
+E9C
+330
+E93
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+574300.0
+ 20
+31000.0
+ 30
+0.0
+ 11
+580300.0
+ 21
+31000.0
+ 31
+0.0
+  0
+MTEXT
+  5
+E9D
+330
+E93
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbMText
+ 10
+577300.0
+ 20
+31245.0
+ 30
+0.0
+ 40
+320.0
+ 71
+5
+  1
+6000
+  7
+Основной
+  0
+POINT
+  5
+E9E
+330
+E93
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+574300.0
+ 20
+31000.0
+ 30
+0.0
+  0
+POINT
+  5
+E9F
+330
+E93
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+574300.0
+ 20
+32100.0
+ 30
+0.0
+  0
+POINT
+  5
+EA0
+330
+E93
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+580300.0
+ 20
+32100.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+E95
+330
+E93
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+EA3
+330
+EA2
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D27
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D27
+  1
+
+  0
+LINE
+  5
+EA5
+330
+EA2
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+562220.0
+ 20
+32100.0
+ 30
+0.0
+ 11
+558360.0
+ 21
+32100.0
+ 31
+0.0
   0
 LINE
   5
 EA6
 330
-EA3
+EA2
 100
 AcDbEntity
   8
@@ -14227,47 +14701,23 @@ AcDbEntity
 100
 AcDbLine
  10
-652500.0
+562220.0
  20
-17920.0
+44100.0
  30
 0.0
  11
-652500.0
+558360.0
  21
-15830.0
+44100.0
  31
 0.0
   0
-LINE
+INSERT
   5
 EA7
 330
-EA3
-100
-AcDbEntity
-  8
-0
-100
-AcDbLine
- 10
-688500.0
- 20
-17920.0
- 30
-0.0
- 11
-688500.0
- 21
-15830.0
- 31
-0.0
-  0
-INSERT
-  5
-EA8
-330
-EA3
+EA2
 100
 AcDbEntity
   8
@@ -14277,21 +14727,23 @@ AcDbBlockReference
   2
 _OBLIQUE
  10
-652500.0
+558500.0
  20
-15970.0
+32100.0
  30
 0.0
  41
 260.0
  42
 260.0
+ 50
+90.0
   0
 INSERT
   5
-EAA
+EA9
 330
-EA3
+EA2
 100
 AcDbEntity
   8
@@ -14301,21 +14753,23 @@ AcDbBlockReference
   2
 _OBLIQUE
  10
-688500.0
+558500.0
  20
-15970.0
+44100.0
  30
 0.0
  41
 260.0
  42
 260.0
+ 50
+90.0
   0
 LINE
   5
-EAC
+EAB
 330
-EA3
+EA2
 100
 AcDbEntity
   8
@@ -14323,23 +14777,23 @@ AcDbEntity
 100
 AcDbLine
  10
-652500.0
+558500.0
  20
-15970.0
+32100.0
  30
 0.0
  11
-688500.0
+558500.0
  21
-15970.0
+44100.0
  31
 0.0
   0
 MTEXT
   5
-EAD
+EAC
 330
-EA3
+EA2
 100
 AcDbEntity
   8
@@ -14347,9 +14801,9 @@ AcDbEntity
 100
 AcDbMText
  10
-670500.0
+558255.0
  20
-16215.0
+38100.0
  30
 0.0
  40
@@ -14357,15 +14811,17 @@ AcDbMText
  71
 5
   1
-36000
+12000
   7
 Основной
+ 50
+90.0
   0
 POINT
   5
-EAE
+EAD
 330
-EA3
+EA2
 100
 AcDbEntity
   8
@@ -14373,9 +14829,27 @@ Defpoints
 100
 AcDbPoint
  10
-652500.0
+558500.0
  20
-15970.0
+32100.0
+ 30
+0.0
+  0
+POINT
+  5
+EAE
+330
+EA2
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+562300.0
+ 20
+32100.0
  30
 0.0
   0
@@ -14383,7 +14857,7 @@ POINT
   5
 EAF
 330
-EA3
+EA2
 100
 AcDbEntity
   8
@@ -14391,35 +14865,17 @@ Defpoints
 100
 AcDbPoint
  10
-652500.0
+562300.0
  20
-18000.0
- 30
-0.0
-  0
-POINT
-  5
-EB0
-330
-EA3
-100
-AcDbEntity
-  8
-Defpoints
-100
-AcDbPoint
- 10
-688500.0
- 20
-18000.0
+44100.0
  30
 0.0
   0
 ENDBLK
   5
-EA5
+EA4
 330
-EA3
+EA2
 100
 AcDbEntity
   8
@@ -14429,9 +14885,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-EB3
+F20
 330
-EB2
+F1F
 100
 AcDbEntity
   8
@@ -14439,7 +14895,7 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
-*D26
+*D28
  70
 1
  10
@@ -14449,15 +14905,15 @@ AcDbBlockBegin
  30
 0.0
   3
-*D26
+*D28
   1
 
   0
 LINE
   5
-EB5
+F22
 330
-EB2
+F1F
 100
 AcDbEntity
   8
@@ -14465,23 +14921,23 @@ AcDbEntity
 100
 AcDbLine
  10
-652420.0
+603600.0
  20
-18000.0
+32020.0
  30
 0.0
  11
-648110.0
+603600.0
  21
-18000.0
+29660.0
  31
 0.0
   0
 LINE
   5
-EB6
+F23
 330
-EB2
+F1F
 100
 AcDbEntity
   8
@@ -14489,23 +14945,23 @@ AcDbEntity
 100
 AcDbLine
  10
-652420.0
+621600.0
  20
-42400.0
+32020.0
  30
 0.0
  11
-648110.0
+621600.0
  21
-42400.0
+29660.0
  31
 0.0
   0
 INSERT
   5
-EB7
+F24
 330
-EB2
+F1F
 100
 AcDbEntity
   8
@@ -14515,23 +14971,21 @@ AcDbBlockReference
   2
 _OBLIQUE
  10
-648250.0
+603600.0
  20
-18000.0
+29800.0
  30
 0.0
  41
 260.0
  42
 260.0
- 50
-90.0
   0
 INSERT
   5
-EB9
+F26
 330
-EB2
+F1F
 100
 AcDbEntity
   8
@@ -14541,23 +14995,21 @@ AcDbBlockReference
   2
 _OBLIQUE
  10
-648250.0
+621600.0
  20
-42400.0
+29800.0
  30
 0.0
  41
 260.0
  42
 260.0
- 50
-90.0
   0
 LINE
   5
-EBB
+F28
 330
-EB2
+F1F
 100
 AcDbEntity
   8
@@ -14565,23 +15017,23 @@ AcDbEntity
 100
 AcDbLine
  10
-648250.0
+603600.0
  20
-18000.0
+29800.0
  30
 0.0
  11
-648250.0
+621600.0
  21
-42400.0
+29800.0
  31
 0.0
   0
 MTEXT
   5
-EBC
+F29
 330
-EB2
+F1F
 100
 AcDbEntity
   8
@@ -14589,7 +15041,1445 @@ AcDbEntity
 100
 AcDbMText
  10
-648005.0
+612600.0
+ 20
+30045.0
+ 30
+0.0
+ 40
+320.0
+ 71
+5
+  1
+18000
+  7
+Основной
+  0
+POINT
+  5
+F2A
+330
+F1F
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+603600.0
+ 20
+29800.0
+ 30
+0.0
+  0
+POINT
+  5
+F2B
+330
+F1F
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+603600.0
+ 20
+32100.0
+ 30
+0.0
+  0
+POINT
+  5
+F2C
+330
+F1F
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+621600.0
+ 20
+32100.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+F21
+330
+F1F
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+F2F
+330
+F2E
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D29
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D29
+  1
+
+  0
+LINE
+  5
+F31
+330
+F2E
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+603600.0
+ 20
+32020.0
+ 30
+0.0
+ 11
+603600.0
+ 21
+30860.0
+ 31
+0.0
+  0
+LINE
+  5
+F32
+330
+F2E
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+609600.0
+ 20
+32020.0
+ 30
+0.0
+ 11
+609600.0
+ 21
+30860.0
+ 31
+0.0
+  0
+INSERT
+  5
+F33
+330
+F2E
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+603600.0
+ 20
+31000.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+  0
+INSERT
+  5
+F35
+330
+F2E
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+609600.0
+ 20
+31000.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+  0
+LINE
+  5
+F37
+330
+F2E
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+603600.0
+ 20
+31000.0
+ 30
+0.0
+ 11
+609600.0
+ 21
+31000.0
+ 31
+0.0
+  0
+MTEXT
+  5
+F38
+330
+F2E
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbMText
+ 10
+606600.0
+ 20
+31245.0
+ 30
+0.0
+ 40
+320.0
+ 71
+5
+  1
+6000
+  7
+Основной
+  0
+POINT
+  5
+F39
+330
+F2E
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+603600.0
+ 20
+31000.0
+ 30
+0.0
+  0
+POINT
+  5
+F3A
+330
+F2E
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+603600.0
+ 20
+32100.0
+ 30
+0.0
+  0
+POINT
+  5
+F3B
+330
+F2E
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+609600.0
+ 20
+32100.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+F30
+330
+F2E
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+F3E
+330
+F3D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D30
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D30
+  1
+
+  0
+LINE
+  5
+F40
+330
+F3D
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+609600.0
+ 20
+32020.0
+ 30
+0.0
+ 11
+609600.0
+ 21
+30860.0
+ 31
+0.0
+  0
+LINE
+  5
+F41
+330
+F3D
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+615600.0
+ 20
+32020.0
+ 30
+0.0
+ 11
+615600.0
+ 21
+30860.0
+ 31
+0.0
+  0
+INSERT
+  5
+F42
+330
+F3D
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+609600.0
+ 20
+31000.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+  0
+INSERT
+  5
+F44
+330
+F3D
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+615600.0
+ 20
+31000.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+  0
+LINE
+  5
+F46
+330
+F3D
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+609600.0
+ 20
+31000.0
+ 30
+0.0
+ 11
+615600.0
+ 21
+31000.0
+ 31
+0.0
+  0
+MTEXT
+  5
+F47
+330
+F3D
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbMText
+ 10
+612600.0
+ 20
+31245.0
+ 30
+0.0
+ 40
+320.0
+ 71
+5
+  1
+6000
+  7
+Основной
+  0
+POINT
+  5
+F48
+330
+F3D
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+609600.0
+ 20
+31000.0
+ 30
+0.0
+  0
+POINT
+  5
+F49
+330
+F3D
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+609600.0
+ 20
+32100.0
+ 30
+0.0
+  0
+POINT
+  5
+F4A
+330
+F3D
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+615600.0
+ 20
+32100.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+F3F
+330
+F3D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+F4D
+330
+F4C
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D31
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D31
+  1
+
+  0
+LINE
+  5
+F4F
+330
+F4C
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+615600.0
+ 20
+32020.0
+ 30
+0.0
+ 11
+615600.0
+ 21
+30860.0
+ 31
+0.0
+  0
+LINE
+  5
+F50
+330
+F4C
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+621600.0
+ 20
+32020.0
+ 30
+0.0
+ 11
+621600.0
+ 21
+30860.0
+ 31
+0.0
+  0
+INSERT
+  5
+F51
+330
+F4C
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+615600.0
+ 20
+31000.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+  0
+INSERT
+  5
+F53
+330
+F4C
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+621600.0
+ 20
+31000.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+  0
+LINE
+  5
+F55
+330
+F4C
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+615600.0
+ 20
+31000.0
+ 30
+0.0
+ 11
+621600.0
+ 21
+31000.0
+ 31
+0.0
+  0
+MTEXT
+  5
+F56
+330
+F4C
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbMText
+ 10
+618600.0
+ 20
+31245.0
+ 30
+0.0
+ 40
+320.0
+ 71
+5
+  1
+6000
+  7
+Основной
+  0
+POINT
+  5
+F57
+330
+F4C
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+615600.0
+ 20
+31000.0
+ 30
+0.0
+  0
+POINT
+  5
+F58
+330
+F4C
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+615600.0
+ 20
+32100.0
+ 30
+0.0
+  0
+POINT
+  5
+F59
+330
+F4C
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+621600.0
+ 20
+32100.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+F4E
+330
+F4C
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+F5C
+330
+F5B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D32
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D32
+  1
+
+  0
+LINE
+  5
+F5E
+330
+F5B
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+603520.0
+ 20
+32100.0
+ 30
+0.0
+ 11
+599660.0
+ 21
+32100.0
+ 31
+0.0
+  0
+LINE
+  5
+F5F
+330
+F5B
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+603520.0
+ 20
+44100.0
+ 30
+0.0
+ 11
+599660.0
+ 21
+44100.0
+ 31
+0.0
+  0
+INSERT
+  5
+F60
+330
+F5B
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+599800.0
+ 20
+32100.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+ 50
+90.0
+  0
+INSERT
+  5
+F62
+330
+F5B
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+599800.0
+ 20
+44100.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+ 50
+90.0
+  0
+LINE
+  5
+F64
+330
+F5B
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+599800.0
+ 20
+32100.0
+ 30
+0.0
+ 11
+599800.0
+ 21
+44100.0
+ 31
+0.0
+  0
+MTEXT
+  5
+F65
+330
+F5B
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbMText
+ 10
+599555.0
+ 20
+38100.0
+ 30
+0.0
+ 40
+320.0
+ 71
+5
+  1
+12000
+  7
+Основной
+ 50
+90.0
+  0
+POINT
+  5
+F66
+330
+F5B
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+599800.0
+ 20
+32100.0
+ 30
+0.0
+  0
+POINT
+  5
+F67
+330
+F5B
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+603600.0
+ 20
+32100.0
+ 30
+0.0
+  0
+POINT
+  5
+F68
+330
+F5B
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+603600.0
+ 20
+44100.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+F5D
+330
+F5B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+FD0
+330
+FCF
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D33
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D33
+  1
+
+  0
+LINE
+  5
+FD2
+330
+FCF
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+652400.0
+ 20
+17920.0
+ 30
+0.0
+ 11
+652400.0
+ 21
+15660.0
+ 31
+0.0
+  0
+LINE
+  5
+FD3
+330
+FCF
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+688400.0
+ 20
+17920.0
+ 30
+0.0
+ 11
+688400.0
+ 21
+15660.0
+ 31
+0.0
+  0
+INSERT
+  5
+FD4
+330
+FCF
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+652400.0
+ 20
+15800.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+  0
+INSERT
+  5
+FD6
+330
+FCF
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+688400.0
+ 20
+15800.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+  0
+LINE
+  5
+FD8
+330
+FCF
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+652400.0
+ 20
+15800.0
+ 30
+0.0
+ 11
+688400.0
+ 21
+15800.0
+ 31
+0.0
+  0
+MTEXT
+  5
+FD9
+330
+FCF
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbMText
+ 10
+670400.0
+ 20
+16045.0
+ 30
+0.0
+ 40
+320.0
+ 71
+5
+  1
+36000
+  7
+Основной
+  0
+POINT
+  5
+FDA
+330
+FCF
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+652400.0
+ 20
+15800.0
+ 30
+0.0
+  0
+POINT
+  5
+FDB
+330
+FCF
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+652400.0
+ 20
+18000.0
+ 30
+0.0
+  0
+POINT
+  5
+FDC
+330
+FCF
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+688400.0
+ 20
+18000.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+FD1
+330
+FCF
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+FDF
+330
+FDE
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D34
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D34
+  1
+
+  0
+LINE
+  5
+FE1
+330
+FDE
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+652320.0
+ 20
+18000.0
+ 30
+0.0
+ 11
+648210.0
+ 21
+18000.0
+ 31
+0.0
+  0
+LINE
+  5
+FE2
+330
+FDE
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+652320.0
+ 20
+42400.0
+ 30
+0.0
+ 11
+648210.0
+ 21
+42400.0
+ 31
+0.0
+  0
+INSERT
+  5
+FE3
+330
+FDE
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+648350.0
+ 20
+18000.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+ 50
+90.0
+  0
+INSERT
+  5
+FE5
+330
+FDE
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbBlockReference
+  2
+_OBLIQUE
+ 10
+648350.0
+ 20
+42400.0
+ 30
+0.0
+ 41
+260.0
+ 42
+260.0
+ 50
+90.0
+  0
+LINE
+  5
+FE7
+330
+FDE
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+648350.0
+ 20
+18000.0
+ 30
+0.0
+ 11
+648350.0
+ 21
+42400.0
+ 31
+0.0
+  0
+MTEXT
+  5
+FE8
+330
+FDE
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbMText
+ 10
+648105.0
  20
 30200.0
  30
@@ -14607,9 +16497,9 @@ AcDbMText
   0
 POINT
   5
-EBD
+FE9
 330
-EB2
+FDE
 100
 AcDbEntity
   8
@@ -14617,7 +16507,7 @@ Defpoints
 100
 AcDbPoint
  10
-648250.0
+648350.0
  20
 18000.0
  30
@@ -14625,9 +16515,9 @@ AcDbPoint
   0
 POINT
   5
-EBE
+FEA
 330
-EB2
+FDE
 100
 AcDbEntity
   8
@@ -14635,7 +16525,7 @@ Defpoints
 100
 AcDbPoint
  10
-652500.0
+652400.0
  20
 18000.0
  30
@@ -14643,9 +16533,9 @@ AcDbPoint
   0
 POINT
   5
-EBF
+FEB
 330
-EB2
+FDE
 100
 AcDbEntity
   8
@@ -14653,7 +16543,7 @@ Defpoints
 100
 AcDbPoint
  10
-652500.0
+652400.0
  20
 42400.0
  30
@@ -14661,9 +16551,9 @@ AcDbPoint
   0
 ENDBLK
   5
-EB4
+FE0
 330
-EB2
+FDE
 100
 AcDbEntity
   8
@@ -14673,9 +16563,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-EF6
+104D
 330
-EF5
+104C
 100
 AcDbEntity
   8
@@ -14699,9 +16589,9 @@ AcDbBlockBegin
   0
 VIEWPORT
   5
-EF9
+1050
 330
-EF5
+104C
 100
 AcDbEntity
  67
@@ -14803,9 +16693,9 @@ AcDbViewport
   0
 VIEWPORT
   5
-EFA
+1051
 330
-EF5
+104C
 100
 AcDbEntity
  67
@@ -14907,9 +16797,9 @@ AcDbViewport
   0
 ENDBLK
   5
-EF7
+104E
 330
-EF5
+104C
 100
 AcDbEntity
   8
@@ -14919,9 +16809,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-F28
+107F
 330
-F27
+107E
 100
 AcDbEntity
   8
@@ -14929,7 +16819,7 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
-*D27
+*D35
  70
 1
  10
@@ -14939,15 +16829,15 @@ AcDbBlockBegin
  30
 0.0
   3
-*D27
+*D35
   1
 
   0
 LINE
   5
-F2A
+1081
 330
-F27
+107E
 100
 AcDbEntity
   8
@@ -14969,9 +16859,9 @@ AcDbLine
   0
 LINE
   5
-F2B
+1082
 330
-F27
+107E
 100
 AcDbEntity
   8
@@ -14993,9 +16883,9 @@ AcDbLine
   0
 INSERT
   5
-F2C
+1083
 330
-F27
+107E
 100
 AcDbEntity
   8
@@ -15017,9 +16907,9 @@ _OBLIQUE
   0
 INSERT
   5
-F2E
+1085
 330
-F27
+107E
 100
 AcDbEntity
   8
@@ -15041,9 +16931,9 @@ _OBLIQUE
   0
 LINE
   5
-F30
+1087
 330
-F27
+107E
 100
 AcDbEntity
   8
@@ -15065,9 +16955,9 @@ AcDbLine
   0
 MTEXT
   5
-F31
+1088
 330
-F27
+107E
 100
 AcDbEntity
   8
@@ -15091,9 +16981,9 @@ AcDbMText
   0
 POINT
   5
-F32
+1089
 330
-F27
+107E
 100
 AcDbEntity
   8
@@ -15109,9 +16999,9 @@ AcDbPoint
   0
 POINT
   5
-F33
+108A
 330
-F27
+107E
 100
 AcDbEntity
   8
@@ -15127,9 +17017,9 @@ AcDbPoint
   0
 POINT
   5
-F34
+108B
 330
-F27
+107E
 100
 AcDbEntity
   8
@@ -15145,9 +17035,9 @@ AcDbPoint
   0
 ENDBLK
   5
-F29
+1080
 330
-F27
+107E
 100
 AcDbEntity
   8
@@ -15157,9 +17047,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-F37
+108E
 330
-F36
+108D
 100
 AcDbEntity
   8
@@ -15167,7 +17057,7 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
-*D28
+*D36
  70
 1
  10
@@ -15177,15 +17067,15 @@ AcDbBlockBegin
  30
 0.0
   3
-*D28
+*D36
   1
 
   0
 LINE
   5
-F39
+1090
 330
-F36
+108D
 100
 AcDbEntity
   8
@@ -15207,9 +17097,9 @@ AcDbLine
   0
 LINE
   5
-F3A
+1091
 330
-F36
+108D
 100
 AcDbEntity
   8
@@ -15231,9 +17121,9 @@ AcDbLine
   0
 INSERT
   5
-F3B
+1092
 330
-F36
+108D
 100
 AcDbEntity
   8
@@ -15257,9 +17147,9 @@ _OBLIQUE
   0
 INSERT
   5
-F3D
+1094
 330
-F36
+108D
 100
 AcDbEntity
   8
@@ -15283,9 +17173,9 @@ _OBLIQUE
   0
 LINE
   5
-F3F
+1096
 330
-F36
+108D
 100
 AcDbEntity
   8
@@ -15307,9 +17197,9 @@ AcDbLine
   0
 MTEXT
   5
-F40
+1097
 330
-F36
+108D
 100
 AcDbEntity
   8
@@ -15335,9 +17225,9 @@ AcDbMText
   0
 POINT
   5
-F41
+1098
 330
-F36
+108D
 100
 AcDbEntity
   8
@@ -15353,9 +17243,9 @@ AcDbPoint
   0
 POINT
   5
-F42
+1099
 330
-F36
+108D
 100
 AcDbEntity
   8
@@ -15371,9 +17261,9 @@ AcDbPoint
   0
 POINT
   5
-F43
+109A
 330
-F36
+108D
 100
 AcDbEntity
   8
@@ -15389,9 +17279,293 @@ AcDbPoint
   0
 ENDBLK
   5
-F38
+108F
 330
-F36
+108D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+F9E
+330
+F9D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space
+  1
+
+  0
+ENDBLK
+  5
+F9F
+330
+F9D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1C
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space6
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space6
+  1
+
+  0
+VIEWPORT
+  5
+AB
+330
+1B
+100
+AcDbEntity
+ 67
+1
+  8
+VIEWPORTS
+100
+AcDbViewport
+ 10
+420.5
+ 20
+297.0
+ 30
+0.0
+ 40
+925.1
+ 41
+653.4000000000001
+ 68
+1
+ 69
+1
+ 12
+420.5
+ 22
+297.0
+ 13
+0.0
+ 23
+0.0
+ 14
+10.0
+ 24
+10.0
+ 15
+10.0
+ 25
+10.0
+ 16
+0.0
+ 26
+0.0
+ 36
+1.0
+ 17
+0.0
+ 27
+0.0
+ 37
+0.0
+ 42
+50.0
+ 43
+0.0
+ 44
+0.0
+ 45
+653.4000000000001
+ 50
+0.0
+ 51
+0.0
+ 72
+100
+ 90
+557088
+  1
+
+281
+0
+ 71
+0
+ 74
+0
+110
+0.0
+120
+0.0
+130
+0.0
+111
+1.0
+121
+0.0
+131
+0.0
+112
+0.0
+122
+1.0
+132
+0.0
+ 79
+0
+146
+0.0
+282
+0
+  0
+VIEWPORT
+  5
+AC
+330
+1B
+100
+AcDbEntity
+ 67
+1
+  8
+Видовые_экраны
+100
+AcDbViewport
+ 10
+420.5
+ 20
+297.0
+ 30
+0.0
+ 40
+839.0
+ 41
+592.0
+ 68
+2
+ 69
+3
+ 12
+42050.0
+ 22
+29700.0
+ 13
+0.0
+ 23
+0.0
+ 14
+10.0
+ 24
+10.0
+ 15
+10.0
+ 25
+10.0
+ 16
+0.0
+ 26
+0.0
+ 36
+1.0
+ 17
+0.0
+ 27
+0.0
+ 37
+0.0
+ 42
+50.0
+ 43
+0.0
+ 44
+0.0
+ 45
+59200.0
+ 50
+0.0
+ 51
+0.0
+ 72
+100
+ 90
+16384
+  1
+
+281
+0
+ 71
+0
+ 74
+0
+110
+0.0
+120
+0.0
+130
+0.0
+111
+1.0
+121
+0.0
+131
+0.0
+112
+0.0
+122
+1.0
+132
+0.0
+ 79
+0
+146
+0.0
+282
+0
+  0
+ENDBLK
+  5
+1D
+330
+1B
 100
 AcDbEntity
   8
@@ -103447,7 +105621,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-DE2
+DE6
 330
 17
 100
@@ -103479,7 +105653,7 @@ AcDbPolyline
   0
 TEXT
   5
-DE3
+DE7
 330
 17
 100
@@ -103511,7 +105685,7 @@ AcDbText
   0
 TEXT
   5
-DE4
+DE8
 330
 17
 100
@@ -103543,7 +105717,7 @@ AcDbText
   0
 TEXT
   5
-DE5
+DE9
 330
 17
 100
@@ -103577,7 +105751,7 @@ AcDbText
   0
 TEXT
   5
-DE6
+DEA
 330
 17
 100
@@ -103611,7 +105785,7 @@ AcDbText
   0
 LINE
   5
-DE7
+DEB
 330
 17
 100
@@ -103635,7 +105809,7 @@ AcDbLine
   0
 LINE
   5
-DE8
+DEC
 330
 17
 100
@@ -103659,7 +105833,7 @@ AcDbLine
   0
 TEXT
   5
-DE9
+DED
 330
 17
 100
@@ -103691,7 +105865,7 @@ AcDbText
   0
 TEXT
   5
-DEA
+DEE
 330
 17
 100
@@ -103723,7 +105897,7 @@ AcDbText
   0
 TEXT
   5
-DEB
+DEF
 330
 17
 100
@@ -103757,7 +105931,7 @@ AcDbText
   0
 TEXT
   5
-DEC
+DF0
 330
 17
 100
@@ -103789,7 +105963,7 @@ AcDbText
   0
 LINE
   5
-DF3
+DF7
 330
 17
 100
@@ -103799,21 +105973,21 @@ AcDbEntity
 100
 AcDbLine
  10
-554600.0
+557400.0
  20
-50250.0
+48950.0
  30
 0.0
  11
-555900.0
+558700.0
  21
-50250.0
+48950.0
  31
 0.0
   0
 TEXT
   5
-DF4
+DF8
 330
 17
 100
@@ -103823,131 +105997,27 @@ AcDbEntity
 100
 AcDbText
  10
-556300.0
+559100.0
  20
-50060.0
+48760.0
  30
 0.0
  40
 680.0
   1
-Перекрытия на отм. +3,000 и +6,000
+Перекрытие на отметке +3,000
   7
 Заголовок
  11
-556300.0
+559100.0
  21
-50060.0
+48760.0
  31
 0.0
 100
 AcDbText
   0
 LINE
-  5
-DF5
-330
-17
-100
-AcDbEntity
-  8
-Оси
-100
-AcDbLine
- 10
-560500.0
- 20
-15090.0
- 30
-0.0
- 11
-560500.0
- 21
-42880.0
- 31
-0.0
-  0
-CIRCLE
-  5
-DF6
-330
-17
-100
-AcDbEntity
-  8
-Размеры
-100
-AcDbCircle
- 10
-560500.0
- 20
-14660.0
- 30
-0.0
- 40
-430.0
-  0
-TEXT
-  5
-DF7
-330
-17
-100
-AcDbEntity
-  8
-Размеры
-100
-AcDbText
- 10
-560500.0
- 20
-14660.0
- 30
-0.0
- 40
-374.1
-  1
-1
-  7
-Основной
- 72
-1
- 11
-560500.0
- 21
-14660.0
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-LINE
-  5
-DF8
-330
-17
-100
-AcDbEntity
-  8
-Оси
-100
-AcDbLine
- 10
-566500.0
- 20
-15090.0
- 30
-0.0
- 11
-566500.0
- 21
-42880.0
- 31
-0.0
-  0
-CIRCLE
   5
 DF9
 330
@@ -103955,19 +106025,23 @@ DF9
 100
 AcDbEntity
   8
-Размеры
+Оси
 100
-AcDbCircle
+AcDbLine
  10
-566500.0
+562300.0
  20
-14660.0
+29190.0
  30
 0.0
- 40
-430.0
+ 11
+562300.0
+ 21
+44580.0
+ 31
+0.0
   0
-TEXT
+CIRCLE
   5
 DFA
 330
@@ -103977,11 +106051,111 @@ AcDbEntity
   8
 Размеры
 100
+AcDbCircle
+ 10
+562300.0
+ 20
+28760.0
+ 30
+0.0
+ 40
+430.0
+  0
+TEXT
+  5
+DFB
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
 AcDbText
  10
-566500.0
+562300.0
  20
-14660.0
+28760.0
+ 30
+0.0
+ 40
+374.1
+  1
+1
+  7
+Основной
+ 72
+1
+ 11
+562300.0
+ 21
+28760.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+DFC
+330
+17
+100
+AcDbEntity
+  8
+Оси
+100
+AcDbLine
+ 10
+568300.0
+ 20
+29190.0
+ 30
+0.0
+ 11
+568300.0
+ 21
+44580.0
+ 31
+0.0
+  0
+CIRCLE
+  5
+DFD
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbCircle
+ 10
+568300.0
+ 20
+28760.0
+ 30
+0.0
+ 40
+430.0
+  0
+TEXT
+  5
+DFE
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbText
+ 10
+568300.0
+ 20
+28760.0
  30
 0.0
  40
@@ -103993,9 +106167,9 @@ AcDbText
  72
 1
  11
-566500.0
+568300.0
  21
-14660.0
+28760.0
  31
 0.0
 100
@@ -104005,7 +106179,7 @@ AcDbText
   0
 LINE
   5
-DFB
+DFF
 330
 17
 100
@@ -104015,21 +106189,21 @@ AcDbEntity
 100
 AcDbLine
  10
-572500.0
+574300.0
  20
-15090.0
+29190.0
  30
 0.0
  11
-572500.0
+574300.0
  21
-42880.0
+44580.0
  31
 0.0
   0
 CIRCLE
   5
-DFC
+E00
 330
 17
 100
@@ -104039,9 +106213,9 @@ AcDbEntity
 100
 AcDbCircle
  10
-572500.0
+574300.0
  20
-14660.0
+28760.0
  30
 0.0
  40
@@ -104049,7 +106223,7 @@ AcDbCircle
   0
 TEXT
   5
-DFD
+E01
 330
 17
 100
@@ -104059,9 +106233,9 @@ AcDbEntity
 100
 AcDbText
  10
-572500.0
+574300.0
  20
-14660.0
+28760.0
  30
 0.0
  40
@@ -104073,9 +106247,9 @@ AcDbText
  72
 1
  11
-572500.0
+574300.0
  21
-14660.0
+28760.0
  31
 0.0
 100
@@ -104085,7 +106259,7 @@ AcDbText
   0
 LINE
   5
-DFE
+E02
 330
 17
 100
@@ -104095,21 +106269,21 @@ AcDbEntity
 100
 AcDbLine
  10
-578500.0
+580300.0
  20
-15090.0
+29190.0
  30
 0.0
  11
-578500.0
+580300.0
  21
-42880.0
+44580.0
  31
 0.0
   0
 CIRCLE
   5
-DFF
+E03
 330
 17
 100
@@ -104119,9 +106293,9 @@ AcDbEntity
 100
 AcDbCircle
  10
-578500.0
+580300.0
  20
-14660.0
+28760.0
  30
 0.0
  40
@@ -104129,7 +106303,7 @@ AcDbCircle
   0
 TEXT
   5
-E00
+E04
 330
 17
 100
@@ -104139,9 +106313,9 @@ AcDbEntity
 100
 AcDbText
  10
-578500.0
+580300.0
  20
-14660.0
+28760.0
  30
 0.0
  40
@@ -104153,9 +106327,9 @@ AcDbText
  72
 1
  11
-578500.0
+580300.0
  21
-14660.0
+28760.0
  31
 0.0
 100
@@ -104164,110 +106338,6 @@ AcDbText
 2
   0
 LINE
-  5
-E01
-330
-17
-100
-AcDbEntity
-  8
-Оси
-100
-AcDbLine
- 10
-584500.0
- 20
-15090.0
- 30
-0.0
- 11
-584500.0
- 21
-42880.0
- 31
-0.0
-  0
-CIRCLE
-  5
-E02
-330
-17
-100
-AcDbEntity
-  8
-Размеры
-100
-AcDbCircle
- 10
-584500.0
- 20
-14660.0
- 30
-0.0
- 40
-430.0
-  0
-TEXT
-  5
-E03
-330
-17
-100
-AcDbEntity
-  8
-Размеры
-100
-AcDbText
- 10
-584500.0
- 20
-14660.0
- 30
-0.0
- 40
-374.1
-  1
-5
-  7
-Основной
- 72
-1
- 11
-584500.0
- 21
-14660.0
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-LINE
-  5
-E04
-330
-17
-100
-AcDbEntity
-  8
-Оси
-100
-AcDbLine
- 10
-590500.0
- 20
-15090.0
- 30
-0.0
- 11
-590500.0
- 21
-42880.0
- 31
-0.0
-  0
-CIRCLE
   5
 E05
 330
@@ -104275,19 +106345,23 @@ E05
 100
 AcDbEntity
   8
-Размеры
+Оси
 100
-AcDbCircle
+AcDbLine
  10
-590500.0
+560330.0
  20
-14660.0
+32100.0
  30
 0.0
- 40
-430.0
+ 11
+580750.0
+ 21
+32100.0
+ 31
+0.0
   0
-TEXT
+CIRCLE
   5
 E06
 330
@@ -104297,151 +106371,11 @@ AcDbEntity
   8
 Размеры
 100
-AcDbText
- 10
-590500.0
- 20
-14660.0
- 30
-0.0
- 40
-374.1
-  1
-6
-  7
-Основной
- 72
-1
- 11
-590500.0
- 21
-14660.0
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-LINE
-  5
-E07
-330
-17
-100
-AcDbEntity
-  8
-Оси
-100
-AcDbLine
- 10
-596500.0
- 20
-15090.0
- 30
-0.0
- 11
-596500.0
- 21
-42880.0
- 31
-0.0
-  0
-CIRCLE
-  5
-E08
-330
-17
-100
-AcDbEntity
-  8
-Размеры
-100
 AcDbCircle
  10
-596500.0
+559880.0
  20
-14660.0
- 30
-0.0
- 40
-430.0
-  0
-TEXT
-  5
-E09
-330
-17
-100
-AcDbEntity
-  8
-Размеры
-100
-AcDbText
- 10
-596500.0
- 20
-14660.0
- 30
-0.0
- 40
-374.1
-  1
-7
-  7
-Основной
- 72
-1
- 11
-596500.0
- 21
-14660.0
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-LINE
-  5
-E0A
-330
-17
-100
-AcDbEntity
-  8
-Оси
-100
-AcDbLine
- 10
-558530.0
- 20
-18000.0
- 30
-0.0
- 11
-596950.0
- 21
-18000.0
- 31
-0.0
-  0
-CIRCLE
-  5
-E0B
-330
-17
-100
-AcDbEntity
-  8
-Размеры
-100
-AcDbCircle
- 10
-558080.0
- 20
-18000.0
+32100.0
  30
 0.0
  40
@@ -104449,7 +106383,7 @@ AcDbCircle
   0
 TEXT
   5
-E0C
+E07
 330
 17
 100
@@ -104459,9 +106393,9 @@ AcDbEntity
 100
 AcDbText
  10
-558080.0
+559880.0
  20
-18000.0
+32100.0
  30
 0.0
  40
@@ -104473,9 +106407,9 @@ AcDbText
  72
 1
  11
-558080.0
+559880.0
  21
-18000.0
+32100.0
  31
 0.0
 100
@@ -104485,7 +106419,7 @@ AcDbText
   0
 LINE
   5
-E0D
+E08
 330
 17
 100
@@ -104495,21 +106429,21 @@ AcDbEntity
 100
 AcDbLine
  10
-558530.0
+560330.0
  20
-24000.0
+38100.0
  30
 0.0
  11
-596950.0
+580750.0
  21
-24000.0
+38100.0
  31
 0.0
   0
 CIRCLE
   5
-E0E
+E09
 330
 17
 100
@@ -104519,9 +106453,9 @@ AcDbEntity
 100
 AcDbCircle
  10
-558080.0
+559880.0
  20
-24000.0
+38100.0
  30
 0.0
  40
@@ -104529,7 +106463,7 @@ AcDbCircle
   0
 TEXT
   5
-E0F
+E0A
 330
 17
 100
@@ -104539,9 +106473,9 @@ AcDbEntity
 100
 AcDbText
  10
-558080.0
+559880.0
  20
-24000.0
+38100.0
  30
 0.0
  40
@@ -104553,9 +106487,9 @@ AcDbText
  72
 1
  11
-558080.0
+559880.0
  21
-24000.0
+38100.0
  31
 0.0
 100
@@ -104565,7 +106499,7 @@ AcDbText
   0
 LINE
   5
-E10
+E0B
 330
 17
 100
@@ -104575,49 +106509,21 @@ AcDbEntity
 100
 AcDbLine
  10
-558530.0
+560330.0
  20
-30000.0
+44100.0
  30
 0.0
  11
-596950.0
+580750.0
  21
-30000.0
+44100.0
  31
 0.0
   0
-LWPOLYLINE
-  5
-E11
-330
-17
-100
-AcDbEntity
-  8
-Размеры
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-558530.0
- 20
-29450.0
- 10
-558960.0
- 20
-29450.0
- 10
-559300.0
- 20
-30000.0
-  0
 CIRCLE
   5
-E12
+E0C
 330
 17
 100
@@ -104627,9 +106533,9 @@ AcDbEntity
 100
 AcDbCircle
  10
-558080.0
+559880.0
  20
-29450.0
+44100.0
  30
 0.0
  40
@@ -104637,7 +106543,7 @@ AcDbCircle
   0
 TEXT
   5
-E13
+E0D
 330
 17
 100
@@ -104647,9 +106553,9 @@ AcDbEntity
 100
 AcDbText
  10
-558080.0
+559880.0
  20
-29450.0
+44100.0
  30
 0.0
  40
@@ -104661,9 +106567,9 @@ AcDbText
  72
 1
  11
-558080.0
+559880.0
  21
-29450.0
+44100.0
  31
 0.0
 100
@@ -104671,39 +106577,179 @@ AcDbText
  73
 2
   0
-LINE
+SOLID
   5
-E14
+E0E
 330
 17
 100
 AcDbEntity
   8
-Оси
+Ригели
 100
-AcDbLine
+AcDbTrace
  10
-557250.0
+562300.0
  20
-30400.0
+31995.0
  30
 0.0
  11
-596950.0
+580300.0
  21
-30400.0
+31995.0
+ 31
+0.0
+ 12
+562300.0
+ 22
+32205.0
+ 32
+0.0
+ 13
+580300.0
+ 23
+32205.0
+ 33
+0.0
+  0
+SOLID
+  5
+E0F
+330
+17
+100
+AcDbEntity
+  8
+Ригели
+100
+AcDbTrace
+ 10
+562300.0
+ 20
+37995.0
+ 30
+0.0
+ 11
+580300.0
+ 21
+37995.0
+ 31
+0.0
+ 12
+562300.0
+ 22
+38205.0
+ 32
+0.0
+ 13
+580300.0
+ 23
+38205.0
+ 33
+0.0
+  0
+SOLID
+  5
+E10
+330
+17
+100
+AcDbEntity
+  8
+Ригели
+100
+AcDbTrace
+ 10
+562300.0
+ 20
+43995.0
+ 30
+0.0
+ 11
+580300.0
+ 21
+43995.0
+ 31
+0.0
+ 12
+562300.0
+ 22
+44205.0
+ 32
+0.0
+ 13
+580300.0
+ 23
+44205.0
+ 33
+0.0
+  0
+LWPOLYLINE
+  5
+E11
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+562320.0
+ 20
+32215.0
+ 10
+563780.0
+ 20
+32215.0
+ 10
+563780.0
+ 20
+37985.0
+ 10
+562320.0
+ 20
+37985.0
+  0
+LINE
+  5
+E12
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+563050.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+563050.0
+ 21
+36300.0
  31
 0.0
   0
 LWPOLYLINE
   5
-E15
+E13
 330
 17
 100
 AcDbEntity
   8
-Размеры
+Настил
 100
 AcDbPolyline
  90
@@ -104711,19 +106757,75 @@ AcDbPolyline
  70
 0
  10
-557250.0
+563158.0
  20
-30950.0
+36060.0
  10
-557680.0
+563050.0
  20
-30950.0
+36300.0
  10
-558020.0
+562942.0
  20
-30400.0
+36060.0
   0
-CIRCLE
+LWPOLYLINE
+  5
+E14
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+562320.0
+ 20
+38215.0
+ 10
+563780.0
+ 20
+38215.0
+ 10
+563780.0
+ 20
+43985.0
+ 10
+562320.0
+ 20
+43985.0
+  0
+LINE
+  5
+E15
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+563050.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+563050.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
   5
 E16
 330
@@ -104731,19 +106833,27 @@ E16
 100
 AcDbEntity
   8
-Размеры
+Настил
 100
-AcDbCircle
+AcDbPolyline
+ 90
+3
+ 70
+0
  10
-556800.0
+563158.0
  20
-30950.0
- 30
-0.0
- 40
-425.0
+42060.0
+ 10
+563050.0
+ 20
+42300.0
+ 10
+562942.0
+ 20
+42060.0
   0
-TEXT
+LWPOLYLINE
   5
 E17
 330
@@ -104751,33 +106861,29 @@ E17
 100
 AcDbEntity
   8
-Размеры
+Настил
 100
-AcDbText
- 10
-556800.0
- 20
-30950.0
- 30
-0.0
- 40
-369.75
-  1
-Г
-  7
-Основной
- 72
+AcDbPolyline
+ 90
+4
+ 70
 1
- 11
-556800.0
- 21
-30950.0
- 31
-0.0
-100
-AcDbText
- 73
-2
+ 10
+563820.0
+ 20
+32215.0
+ 10
+565280.0
+ 20
+32215.0
+ 10
+565280.0
+ 20
+37985.0
+ 10
+563820.0
+ 20
+37985.0
   0
 LINE
   5
@@ -104787,23 +106893,23 @@ E18
 100
 AcDbEntity
   8
-Оси
+Настил
 100
 AcDbLine
  10
-558530.0
+564550.0
  20
-36400.0
+34000.0
  30
 0.0
  11
-596950.0
+564550.0
  21
-36400.0
+36300.0
  31
 0.0
   0
-CIRCLE
+LWPOLYLINE
   5
 E19
 330
@@ -104811,19 +106917,27 @@ E19
 100
 AcDbEntity
   8
-Размеры
+Настил
 100
-AcDbCircle
+AcDbPolyline
+ 90
+3
+ 70
+0
  10
-558080.0
+564658.0
  20
-36400.0
- 30
-0.0
- 40
-425.0
+36060.0
+ 10
+564550.0
+ 20
+36300.0
+ 10
+564442.0
+ 20
+36060.0
   0
-TEXT
+LWPOLYLINE
   5
 E1A
 330
@@ -104831,33 +106945,29 @@ E1A
 100
 AcDbEntity
   8
-Размеры
+Настил
 100
-AcDbText
- 10
-558080.0
- 20
-36400.0
- 30
-0.0
- 40
-369.75
-  1
-Д
-  7
-Основной
- 72
+AcDbPolyline
+ 90
+4
+ 70
 1
- 11
-558080.0
- 21
-36400.0
- 31
-0.0
-100
-AcDbText
- 73
-2
+ 10
+563820.0
+ 20
+38215.0
+ 10
+565280.0
+ 20
+38215.0
+ 10
+565280.0
+ 20
+43985.0
+ 10
+563820.0
+ 20
+43985.0
   0
 LINE
   5
@@ -104867,23 +106977,23 @@ E1B
 100
 AcDbEntity
   8
-Оси
+Настил
 100
 AcDbLine
  10
-558530.0
+564550.0
  20
-42400.0
+40000.0
  30
 0.0
  11
-596950.0
+564550.0
  21
-42400.0
+42300.0
  31
 0.0
   0
-CIRCLE
+LWPOLYLINE
   5
 E1C
 330
@@ -104891,19 +107001,27 @@ E1C
 100
 AcDbEntity
   8
-Размеры
+Настил
 100
-AcDbCircle
+AcDbPolyline
+ 90
+3
+ 70
+0
  10
-558080.0
+564658.0
  20
-42400.0
- 30
-0.0
- 40
-425.0
+42060.0
+ 10
+564550.0
+ 20
+42300.0
+ 10
+564442.0
+ 20
+42060.0
   0
-TEXT
+LWPOLYLINE
   5
 E1D
 330
@@ -104911,37 +107029,2131 @@ E1D
 100
 AcDbEntity
   8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+565320.0
+ 20
+32215.0
+ 10
+566780.0
+ 20
+32215.0
+ 10
+566780.0
+ 20
+37985.0
+ 10
+565320.0
+ 20
+37985.0
+  0
+LINE
+  5
+E1E
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+566050.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+566050.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E1F
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+566158.0
+ 20
+36060.0
+ 10
+566050.0
+ 20
+36300.0
+ 10
+565942.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+E20
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+565320.0
+ 20
+38215.0
+ 10
+566780.0
+ 20
+38215.0
+ 10
+566780.0
+ 20
+43985.0
+ 10
+565320.0
+ 20
+43985.0
+  0
+LINE
+  5
+E21
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+566050.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+566050.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E22
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+566158.0
+ 20
+42060.0
+ 10
+566050.0
+ 20
+42300.0
+ 10
+565942.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+E23
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+566820.0
+ 20
+32215.0
+ 10
+568280.0
+ 20
+32215.0
+ 10
+568280.0
+ 20
+37985.0
+ 10
+566820.0
+ 20
+37985.0
+  0
+LINE
+  5
+E24
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+567550.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+567550.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E25
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+567658.0
+ 20
+36060.0
+ 10
+567550.0
+ 20
+36300.0
+ 10
+567442.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+E26
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+566820.0
+ 20
+38215.0
+ 10
+568280.0
+ 20
+38215.0
+ 10
+568280.0
+ 20
+43985.0
+ 10
+566820.0
+ 20
+43985.0
+  0
+LINE
+  5
+E27
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+567550.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+567550.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E28
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+567658.0
+ 20
+42060.0
+ 10
+567550.0
+ 20
+42300.0
+ 10
+567442.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+E29
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+568320.0
+ 20
+32215.0
+ 10
+569780.0
+ 20
+32215.0
+ 10
+569780.0
+ 20
+37985.0
+ 10
+568320.0
+ 20
+37985.0
+  0
+LINE
+  5
+E2A
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+569050.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+569050.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E2B
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+569158.0
+ 20
+36060.0
+ 10
+569050.0
+ 20
+36300.0
+ 10
+568942.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+E2C
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+568320.0
+ 20
+38215.0
+ 10
+569780.0
+ 20
+38215.0
+ 10
+569780.0
+ 20
+43985.0
+ 10
+568320.0
+ 20
+43985.0
+  0
+LINE
+  5
+E2D
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+569050.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+569050.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E2E
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+569158.0
+ 20
+42060.0
+ 10
+569050.0
+ 20
+42300.0
+ 10
+568942.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+E2F
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+569820.0
+ 20
+32215.0
+ 10
+571280.0
+ 20
+32215.0
+ 10
+571280.0
+ 20
+37985.0
+ 10
+569820.0
+ 20
+37985.0
+  0
+LINE
+  5
+E30
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+570550.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+570550.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E31
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+570658.0
+ 20
+36060.0
+ 10
+570550.0
+ 20
+36300.0
+ 10
+570442.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+E32
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+569820.0
+ 20
+38215.0
+ 10
+571280.0
+ 20
+38215.0
+ 10
+571280.0
+ 20
+43985.0
+ 10
+569820.0
+ 20
+43985.0
+  0
+LINE
+  5
+E33
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+570550.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+570550.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E34
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+570658.0
+ 20
+42060.0
+ 10
+570550.0
+ 20
+42300.0
+ 10
+570442.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+E35
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+571320.0
+ 20
+38215.0
+ 10
+572780.0
+ 20
+38215.0
+ 10
+572780.0
+ 20
+43985.0
+ 10
+571320.0
+ 20
+43985.0
+  0
+LINE
+  5
+E36
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+572050.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+572050.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E37
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+572158.0
+ 20
+42060.0
+ 10
+572050.0
+ 20
+42300.0
+ 10
+571942.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+E38
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+572820.0
+ 20
+38215.0
+ 10
+574280.0
+ 20
+38215.0
+ 10
+574280.0
+ 20
+43985.0
+ 10
+572820.0
+ 20
+43985.0
+  0
+LINE
+  5
+E39
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+573550.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+573550.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E3A
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+573658.0
+ 20
+42060.0
+ 10
+573550.0
+ 20
+42300.0
+ 10
+573442.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+E3B
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+574320.0
+ 20
+32215.0
+ 10
+575780.0
+ 20
+32215.0
+ 10
+575780.0
+ 20
+37985.0
+ 10
+574320.0
+ 20
+37985.0
+  0
+LINE
+  5
+E3C
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+575050.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+575050.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E3D
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+575158.0
+ 20
+36060.0
+ 10
+575050.0
+ 20
+36300.0
+ 10
+574942.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+E3E
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+574320.0
+ 20
+38215.0
+ 10
+575780.0
+ 20
+38215.0
+ 10
+575780.0
+ 20
+43985.0
+ 10
+574320.0
+ 20
+43985.0
+  0
+LINE
+  5
+E3F
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+575050.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+575050.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E40
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+575158.0
+ 20
+42060.0
+ 10
+575050.0
+ 20
+42300.0
+ 10
+574942.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+E41
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+575820.0
+ 20
+32215.0
+ 10
+577280.0
+ 20
+32215.0
+ 10
+577280.0
+ 20
+37985.0
+ 10
+575820.0
+ 20
+37985.0
+  0
+LINE
+  5
+E42
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+576550.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+576550.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E43
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+576658.0
+ 20
+36060.0
+ 10
+576550.0
+ 20
+36300.0
+ 10
+576442.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+E44
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+575820.0
+ 20
+38215.0
+ 10
+577280.0
+ 20
+38215.0
+ 10
+577280.0
+ 20
+43985.0
+ 10
+575820.0
+ 20
+43985.0
+  0
+LINE
+  5
+E45
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+576550.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+576550.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E46
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+576658.0
+ 20
+42060.0
+ 10
+576550.0
+ 20
+42300.0
+ 10
+576442.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+E47
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+577320.0
+ 20
+32215.0
+ 10
+578780.0
+ 20
+32215.0
+ 10
+578780.0
+ 20
+37985.0
+ 10
+577320.0
+ 20
+37985.0
+  0
+LINE
+  5
+E48
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+578050.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+578050.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E49
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+578158.0
+ 20
+36060.0
+ 10
+578050.0
+ 20
+36300.0
+ 10
+577942.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+E4A
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+577320.0
+ 20
+38215.0
+ 10
+578780.0
+ 20
+38215.0
+ 10
+578780.0
+ 20
+43985.0
+ 10
+577320.0
+ 20
+43985.0
+  0
+LINE
+  5
+E4B
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+578050.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+578050.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E4C
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+578158.0
+ 20
+42060.0
+ 10
+578050.0
+ 20
+42300.0
+ 10
+577942.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+E4D
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+578820.0
+ 20
+32215.0
+ 10
+580280.0
+ 20
+32215.0
+ 10
+580280.0
+ 20
+37985.0
+ 10
+578820.0
+ 20
+37985.0
+  0
+LINE
+  5
+E4E
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+579550.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+579550.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E4F
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+579658.0
+ 20
+36060.0
+ 10
+579550.0
+ 20
+36300.0
+ 10
+579442.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+E50
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+578820.0
+ 20
+38215.0
+ 10
+580280.0
+ 20
+38215.0
+ 10
+580280.0
+ 20
+43985.0
+ 10
+578820.0
+ 20
+43985.0
+  0
+LINE
+  5
+E51
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+579550.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+579550.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+E52
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+579658.0
+ 20
+42060.0
+ 10
+579550.0
+ 20
+42300.0
+ 10
+579442.0
+ 20
+42060.0
+  0
+SOLID
+  5
+E53
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+562140.0
+ 20
+31940.0
+ 30
+0.0
+ 11
+562460.0
+ 21
+31940.0
+ 31
+0.0
+ 12
+562140.0
+ 22
+32260.0
+ 32
+0.0
+ 13
+562460.0
+ 23
+32260.0
+ 33
+0.0
+  0
+SOLID
+  5
+E54
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+562140.0
+ 20
+37940.0
+ 30
+0.0
+ 11
+562460.0
+ 21
+37940.0
+ 31
+0.0
+ 12
+562140.0
+ 22
+38260.0
+ 32
+0.0
+ 13
+562460.0
+ 23
+38260.0
+ 33
+0.0
+  0
+SOLID
+  5
+E55
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+562140.0
+ 20
+43940.0
+ 30
+0.0
+ 11
+562460.0
+ 21
+43940.0
+ 31
+0.0
+ 12
+562140.0
+ 22
+44260.0
+ 32
+0.0
+ 13
+562460.0
+ 23
+44260.0
+ 33
+0.0
+  0
+SOLID
+  5
+E56
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+568140.0
+ 20
+31940.0
+ 30
+0.0
+ 11
+568460.0
+ 21
+31940.0
+ 31
+0.0
+ 12
+568140.0
+ 22
+32260.0
+ 32
+0.0
+ 13
+568460.0
+ 23
+32260.0
+ 33
+0.0
+  0
+SOLID
+  5
+E57
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+568140.0
+ 20
+37940.0
+ 30
+0.0
+ 11
+568460.0
+ 21
+37940.0
+ 31
+0.0
+ 12
+568140.0
+ 22
+38260.0
+ 32
+0.0
+ 13
+568460.0
+ 23
+38260.0
+ 33
+0.0
+  0
+SOLID
+  5
+E58
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+568140.0
+ 20
+43940.0
+ 30
+0.0
+ 11
+568460.0
+ 21
+43940.0
+ 31
+0.0
+ 12
+568140.0
+ 22
+44260.0
+ 32
+0.0
+ 13
+568460.0
+ 23
+44260.0
+ 33
+0.0
+  0
+SOLID
+  5
+E59
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+574140.0
+ 20
+31940.0
+ 30
+0.0
+ 11
+574460.0
+ 21
+31940.0
+ 31
+0.0
+ 12
+574140.0
+ 22
+32260.0
+ 32
+0.0
+ 13
+574460.0
+ 23
+32260.0
+ 33
+0.0
+  0
+SOLID
+  5
+E5A
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+574140.0
+ 20
+37940.0
+ 30
+0.0
+ 11
+574460.0
+ 21
+37940.0
+ 31
+0.0
+ 12
+574140.0
+ 22
+38260.0
+ 32
+0.0
+ 13
+574460.0
+ 23
+38260.0
+ 33
+0.0
+  0
+SOLID
+  5
+E5B
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+574140.0
+ 20
+43940.0
+ 30
+0.0
+ 11
+574460.0
+ 21
+43940.0
+ 31
+0.0
+ 12
+574140.0
+ 22
+44260.0
+ 32
+0.0
+ 13
+574460.0
+ 23
+44260.0
+ 33
+0.0
+  0
+SOLID
+  5
+E5C
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+580140.0
+ 20
+31940.0
+ 30
+0.0
+ 11
+580460.0
+ 21
+31940.0
+ 31
+0.0
+ 12
+580140.0
+ 22
+32260.0
+ 32
+0.0
+ 13
+580460.0
+ 23
+32260.0
+ 33
+0.0
+  0
+SOLID
+  5
+E5D
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+580140.0
+ 20
+37940.0
+ 30
+0.0
+ 11
+580460.0
+ 21
+37940.0
+ 31
+0.0
+ 12
+580140.0
+ 22
+38260.0
+ 32
+0.0
+ 13
+580460.0
+ 23
+38260.0
+ 33
+0.0
+  0
+SOLID
+  5
+E5E
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+580140.0
+ 20
+43940.0
+ 30
+0.0
+ 11
+580460.0
+ 21
+43940.0
+ 31
+0.0
+ 12
+580140.0
+ 22
+44260.0
+ 32
+0.0
+ 13
+580460.0
+ 23
+44260.0
+ 33
+0.0
+  0
+LWPOLYLINE
+  5
+E5F
+330
+17
+100
+AcDbEntity
+  8
+Разрезы
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+571300.0
+ 20
+32100.0
+ 10
+574300.0
+ 20
+32100.0
+ 10
+574300.0
+ 20
+38100.0
+ 10
+571300.0
+ 20
+38100.0
+  0
+SOLID
+  5
+E60
+330
+17
+100
+AcDbEntity
+  8
+Ригели
+100
+AcDbTrace
+ 10
+571230.0
+ 20
+32180.0
+ 30
+0.0
+ 11
+571370.0
+ 21
+32180.0
+ 31
+0.0
+ 12
+571230.0
+ 22
+38020.0
+ 32
+0.0
+ 13
+571370.0
+ 23
+38020.0
+ 33
+0.0
+  0
+SOLID
+  5
+E61
+330
+17
+100
+AcDbEntity
+  8
+Ригели
+100
+AcDbTrace
+ 10
+574230.0
+ 20
+32180.0
+ 30
+0.0
+ 11
+574370.0
+ 21
+32180.0
+ 31
+0.0
+ 12
+574230.0
+ 22
+38020.0
+ 32
+0.0
+ 13
+574370.0
+ 23
+38020.0
+ 33
+0.0
+  0
+LINE
+  5
+E62
+330
+17
+100
+AcDbEntity
+  8
 Размеры
+100
+AcDbLine
+ 10
+571300.0
+ 20
+32100.0
+ 30
+0.0
+ 11
+574300.0
+ 21
+38100.0
+ 31
+0.0
+  0
+LINE
+  5
+E63
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbLine
+ 10
+571300.0
+ 20
+38100.0
+ 30
+0.0
+ 11
+574300.0
+ 21
+32100.0
+ 31
+0.0
+  0
+TEXT
+  5
+E64
+330
+17
+100
+AcDbEntity
+  8
+Заголовки
 100
 AcDbText
  10
-558080.0
+572800.0
  20
-42400.0
+32760.0
  30
 0.0
  40
-369.75
+500.0
   1
-Е
+ЛП
   7
-Основной
+Заголовок
  72
 1
  11
-558080.0
+572800.0
  21
-42400.0
+32760.0
  31
 0.0
 100
 AcDbText
- 73
-2
   0
 DIMENSION
   5
-E1E
+E65
 330
 17
 100
@@ -104957,15 +109169,15 @@ AcDbDimension
   3
 Размер_100
  10
-560500.0
+562300.0
  20
-15970.0
+29800.0
  30
 0.0
  11
-578500.0
+571300.0
  21
-16215.0
+30045.0
  31
 0.0
  70
@@ -104977,15 +109189,15 @@ AcDbDimension
 100
 AcDbAlignedDimension
  13
-560500.0
+562300.0
  23
-18000.0
+32100.0
  33
 0.0
  14
-596500.0
+580300.0
  24
-18000.0
+32100.0
  34
 0.0
  50
@@ -104995,7 +109207,7 @@ AcDbRotatedDimension
   0
 DIMENSION
   5
-E2D
+E74
 330
 17
 100
@@ -105011,15 +109223,15 @@ AcDbDimension
   3
 Размер_100
  10
-556250.0
+562300.0
  20
-18000.0
+31000.0
  30
 0.0
  11
-556005.0
+565300.0
  21
-30200.0
+31245.0
  31
 0.0
  70
@@ -105031,15 +109243,177 @@ AcDbDimension
 100
 AcDbAlignedDimension
  13
-560500.0
+562300.0
  23
-18000.0
+32100.0
  33
 0.0
  14
-560500.0
+568300.0
  24
-42400.0
+32100.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+  0
+DIMENSION
+  5
+E83
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbDimension
+280
+0
+  2
+*D25
+  3
+Размер_100
+ 10
+568300.0
+ 20
+31000.0
+ 30
+0.0
+ 11
+571300.0
+ 21
+31245.0
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+568300.0
+ 23
+32100.0
+ 33
+0.0
+ 14
+574300.0
+ 24
+32100.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+  0
+DIMENSION
+  5
+E92
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbDimension
+280
+0
+  2
+*D26
+  3
+Размер_100
+ 10
+574300.0
+ 20
+31000.0
+ 30
+0.0
+ 11
+577300.0
+ 21
+31245.0
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+574300.0
+ 23
+32100.0
+ 33
+0.0
+ 14
+580300.0
+ 24
+32100.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+  0
+DIMENSION
+  5
+EA1
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbDimension
+280
+0
+  2
+*D27
+  3
+Размер_100
+ 10
+558500.0
+ 20
+32100.0
+ 30
+0.0
+ 11
+558255.0
+ 21
+38100.0
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+562300.0
+ 23
+32100.0
+ 33
+0.0
+ 14
+562300.0
+ 24
+44100.0
  34
 0.0
  50
@@ -105047,9 +109421,65 @@ AcDbAlignedDimension
 100
 AcDbRotatedDimension
   0
-LWPOLYLINE
+LINE
   5
-E3C
+EB0
+330
+17
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+598700.0
+ 20
+48950.0
+ 30
+0.0
+ 11
+600000.0
+ 21
+48950.0
+ 31
+0.0
+  0
+TEXT
+  5
+EB1
+330
+17
+100
+AcDbEntity
+  8
+Заголовки
+100
+AcDbText
+ 10
+600400.0
+ 20
+48760.0
+ 30
+0.0
+ 40
+680.0
+  1
+Перекрытие на отметке +6,000
+  7
+Заголовок
+ 11
+600400.0
+ 21
+48760.0
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+EB2
 330
 17
 100
@@ -105057,943 +109487,3099 @@ AcDbEntity
   8
 Оси
 100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-560500.0
- 20
-18000.0
- 10
-596500.0
- 20
-18000.0
- 10
-596500.0
- 20
-42400.0
- 10
-560500.0
- 20
-42400.0
-  0
-LWPOLYLINE
-  5
-E3D
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-560545.0
- 20
-18045.0
- 10
-566455.0
- 20
-18045.0
- 10
-566455.0
- 20
-19455.0
- 10
-560545.0
- 20
-19455.0
-  0
-LWPOLYLINE
-  5
-E3E
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-560545.0
- 20
-19545.0
- 10
-566455.0
- 20
-19545.0
- 10
-566455.0
- 20
-20955.0
- 10
-560545.0
- 20
-20955.0
-  0
-LWPOLYLINE
-  5
-E3F
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-560545.0
- 20
-21045.0
- 10
-566455.0
- 20
-21045.0
- 10
-566455.0
- 20
-22455.0
- 10
-560545.0
- 20
-22455.0
-  0
-LWPOLYLINE
-  5
-E40
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-560545.0
- 20
-22545.0
- 10
-566455.0
- 20
-22545.0
- 10
-566455.0
- 20
-23955.0
- 10
-560545.0
- 20
-23955.0
-  0
-LWPOLYLINE
-  5
-E41
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-560545.0
- 20
-24045.0
- 10
-566455.0
- 20
-24045.0
- 10
-566455.0
- 20
-25455.0
- 10
-560545.0
- 20
-25455.0
-  0
-LWPOLYLINE
-  5
-E42
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-560545.0
- 20
-25545.0
- 10
-566455.0
- 20
-25545.0
- 10
-566455.0
- 20
-26955.0
- 10
-560545.0
- 20
-26955.0
-  0
-LWPOLYLINE
-  5
-E43
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-560545.0
- 20
-27045.0
- 10
-566455.0
- 20
-27045.0
- 10
-566455.0
- 20
-28455.0
- 10
-560545.0
- 20
-28455.0
-  0
-LWPOLYLINE
-  5
-E44
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-560545.0
- 20
-28545.0
- 10
-566455.0
- 20
-28545.0
- 10
-566455.0
- 20
-29955.0
- 10
-560545.0
- 20
-29955.0
-  0
-LWPOLYLINE
-  5
-E45
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-566545.0
- 20
-18045.0
- 10
-569455.0
- 20
-18045.0
- 10
-569455.0
- 20
-19455.0
- 10
-566545.0
- 20
-19455.0
-  0
-LWPOLYLINE
-  5
-E46
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-566545.0
- 20
-19545.0
- 10
-569455.0
- 20
-19545.0
- 10
-569455.0
- 20
-20955.0
- 10
-566545.0
- 20
-20955.0
-  0
-LWPOLYLINE
-  5
-E47
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-566545.0
- 20
-21045.0
- 10
-569455.0
- 20
-21045.0
- 10
-569455.0
- 20
-22455.0
- 10
-566545.0
- 20
-22455.0
-  0
-LWPOLYLINE
-  5
-E48
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-566545.0
- 20
-22545.0
- 10
-569455.0
- 20
-22545.0
- 10
-569455.0
- 20
-23955.0
- 10
-566545.0
- 20
-23955.0
-  0
-LWPOLYLINE
-  5
-E49
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-566545.0
- 20
-24045.0
- 10
-572455.0
- 20
-24045.0
- 10
-572455.0
- 20
-25455.0
- 10
-566545.0
- 20
-25455.0
-  0
-LWPOLYLINE
-  5
-E4A
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-566545.0
- 20
-25545.0
- 10
-572455.0
- 20
-25545.0
- 10
-572455.0
- 20
-26955.0
- 10
-566545.0
- 20
-26955.0
-  0
-LWPOLYLINE
-  5
-E4B
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-566545.0
- 20
-27045.0
- 10
-572455.0
- 20
-27045.0
- 10
-572455.0
- 20
-28455.0
- 10
-566545.0
- 20
-28455.0
-  0
-LWPOLYLINE
-  5
-E4C
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-566545.0
- 20
-28545.0
- 10
-572455.0
- 20
-28545.0
- 10
-572455.0
- 20
-29955.0
- 10
-566545.0
- 20
-29955.0
-  0
-LWPOLYLINE
-  5
-E4D
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-572545.0
- 20
-18045.0
- 10
-578455.0
- 20
-18045.0
- 10
-578455.0
- 20
-19455.0
- 10
-572545.0
- 20
-19455.0
-  0
-LWPOLYLINE
-  5
-E4E
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-572545.0
- 20
-19545.0
- 10
-578455.0
- 20
-19545.0
- 10
-578455.0
- 20
-20955.0
- 10
-572545.0
- 20
-20955.0
-  0
-LWPOLYLINE
-  5
-E4F
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-572545.0
- 20
-21045.0
- 10
-578455.0
- 20
-21045.0
- 10
-578455.0
- 20
-22455.0
- 10
-572545.0
- 20
-22455.0
-  0
-LWPOLYLINE
-  5
-E50
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-572545.0
- 20
-22545.0
- 10
-578455.0
- 20
-22545.0
- 10
-578455.0
- 20
-23955.0
- 10
-572545.0
- 20
-23955.0
-  0
-LWPOLYLINE
-  5
-E51
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-572545.0
- 20
-24045.0
- 10
-578455.0
- 20
-24045.0
- 10
-578455.0
- 20
-25455.0
- 10
-572545.0
- 20
-25455.0
-  0
-LWPOLYLINE
-  5
-E52
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-572545.0
- 20
-25545.0
- 10
-578455.0
- 20
-25545.0
- 10
-578455.0
- 20
-26955.0
- 10
-572545.0
- 20
-26955.0
-  0
-LWPOLYLINE
-  5
-E53
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-572545.0
- 20
-27045.0
- 10
-578455.0
- 20
-27045.0
- 10
-578455.0
- 20
-28455.0
- 10
-572545.0
- 20
-28455.0
-  0
-LWPOLYLINE
-  5
-E54
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-572545.0
- 20
-28545.0
- 10
-578455.0
- 20
-28545.0
- 10
-578455.0
- 20
-29955.0
- 10
-572545.0
- 20
-29955.0
-  0
-LWPOLYLINE
-  5
-E55
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-569500.0
- 20
-18000.0
- 10
-572500.0
- 20
-18000.0
- 10
-572500.0
- 20
-24000.0
- 10
-569500.0
- 20
-24000.0
-  0
-LINE
-  5
-E56
-330
-17
-100
-AcDbEntity
-  8
-Детали
-100
 AcDbLine
  10
-569500.0
+603600.0
  20
-18000.0
+29190.0
  30
 0.0
  11
-572500.0
+603600.0
  21
-24000.0
+44580.0
  31
 0.0
   0
-LINE
+CIRCLE
   5
-E57
+EB3
 330
 17
 100
 AcDbEntity
   8
-Детали
+Размеры
 100
-AcDbLine
+AcDbCircle
  10
-572500.0
+603600.0
  20
-18000.0
- 30
-0.0
- 11
-569500.0
- 21
-24000.0
- 31
-0.0
-  0
-TEXT
-  5
-E58
-330
-17
-100
-AcDbEntity
-  8
-Текст
-100
-AcDbText
- 10
-580800.0
- 20
-25600.0
+28760.0
  30
 0.0
  40
-450.0
-  1
-Производственный пролёт
-  7
-Основной
- 11
-580800.0
- 21
-25600.0
- 31
-0.0
-100
-AcDbText
+430.0
   0
 TEXT
   5
-E59
+EB4
 330
 17
 100
 AcDbEntity
   8
-Текст
+Размеры
 100
 AcDbText
  10
-563100.0
+603600.0
  20
-35000.0
+28760.0
  30
 0.0
  40
-460.0
+374.1
   1
-Зона без междуэтажного перекрытия
+1
   7
 Основной
+ 72
+1
  11
-563100.0
+603600.0
  21
-35000.0
+28760.0
  31
 0.0
 100
 AcDbText
+ 73
+2
+  0
+LINE
+  5
+EB5
+330
+17
+100
+AcDbEntity
+  8
+Оси
+100
+AcDbLine
+ 10
+609600.0
+ 20
+29190.0
+ 30
+0.0
+ 11
+609600.0
+ 21
+44580.0
+ 31
+0.0
+  0
+CIRCLE
+  5
+EB6
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbCircle
+ 10
+609600.0
+ 20
+28760.0
+ 30
+0.0
+ 40
+430.0
   0
 TEXT
   5
-E5A
+EB7
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbText
+ 10
+609600.0
+ 20
+28760.0
+ 30
+0.0
+ 40
+374.1
+  1
+2
+  7
+Основной
+ 72
+1
+ 11
+609600.0
+ 21
+28760.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+EB8
+330
+17
+100
+AcDbEntity
+  8
+Оси
+100
+AcDbLine
+ 10
+615600.0
+ 20
+29190.0
+ 30
+0.0
+ 11
+615600.0
+ 21
+44580.0
+ 31
+0.0
+  0
+CIRCLE
+  5
+EB9
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbCircle
+ 10
+615600.0
+ 20
+28760.0
+ 30
+0.0
+ 40
+430.0
+  0
+TEXT
+  5
+EBA
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbText
+ 10
+615600.0
+ 20
+28760.0
+ 30
+0.0
+ 40
+374.1
+  1
+3
+  7
+Основной
+ 72
+1
+ 11
+615600.0
+ 21
+28760.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+EBB
+330
+17
+100
+AcDbEntity
+  8
+Оси
+100
+AcDbLine
+ 10
+621600.0
+ 20
+29190.0
+ 30
+0.0
+ 11
+621600.0
+ 21
+44580.0
+ 31
+0.0
+  0
+CIRCLE
+  5
+EBC
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbCircle
+ 10
+621600.0
+ 20
+28760.0
+ 30
+0.0
+ 40
+430.0
+  0
+TEXT
+  5
+EBD
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbText
+ 10
+621600.0
+ 20
+28760.0
+ 30
+0.0
+ 40
+374.1
+  1
+4
+  7
+Основной
+ 72
+1
+ 11
+621600.0
+ 21
+28760.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+EBE
+330
+17
+100
+AcDbEntity
+  8
+Оси
+100
+AcDbLine
+ 10
+601630.0
+ 20
+32100.0
+ 30
+0.0
+ 11
+622050.0
+ 21
+32100.0
+ 31
+0.0
+  0
+CIRCLE
+  5
+EBF
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbCircle
+ 10
+601180.0
+ 20
+32100.0
+ 30
+0.0
+ 40
+425.0
+  0
+TEXT
+  5
+EC0
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbText
+ 10
+601180.0
+ 20
+32100.0
+ 30
+0.0
+ 40
+369.75
+  1
+А
+  7
+Основной
+ 72
+1
+ 11
+601180.0
+ 21
+32100.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+EC1
+330
+17
+100
+AcDbEntity
+  8
+Оси
+100
+AcDbLine
+ 10
+601630.0
+ 20
+38100.0
+ 30
+0.0
+ 11
+622050.0
+ 21
+38100.0
+ 31
+0.0
+  0
+CIRCLE
+  5
+EC2
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbCircle
+ 10
+601180.0
+ 20
+38100.0
+ 30
+0.0
+ 40
+425.0
+  0
+TEXT
+  5
+EC3
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbText
+ 10
+601180.0
+ 20
+38100.0
+ 30
+0.0
+ 40
+369.75
+  1
+Б
+  7
+Основной
+ 72
+1
+ 11
+601180.0
+ 21
+38100.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+EC4
+330
+17
+100
+AcDbEntity
+  8
+Оси
+100
+AcDbLine
+ 10
+601630.0
+ 20
+44100.0
+ 30
+0.0
+ 11
+622050.0
+ 21
+44100.0
+ 31
+0.0
+  0
+CIRCLE
+  5
+EC5
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbCircle
+ 10
+601180.0
+ 20
+44100.0
+ 30
+0.0
+ 40
+425.0
+  0
+TEXT
+  5
+EC6
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbText
+ 10
+601180.0
+ 20
+44100.0
+ 30
+0.0
+ 40
+369.75
+  1
+В
+  7
+Основной
+ 72
+1
+ 11
+601180.0
+ 21
+44100.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+SOLID
+  5
+EC7
+330
+17
+100
+AcDbEntity
+  8
+Ригели
+100
+AcDbTrace
+ 10
+603600.0
+ 20
+31995.0
+ 30
+0.0
+ 11
+621600.0
+ 21
+31995.0
+ 31
+0.0
+ 12
+603600.0
+ 22
+32205.0
+ 32
+0.0
+ 13
+621600.0
+ 23
+32205.0
+ 33
+0.0
+  0
+SOLID
+  5
+EC8
+330
+17
+100
+AcDbEntity
+  8
+Ригели
+100
+AcDbTrace
+ 10
+603600.0
+ 20
+37995.0
+ 30
+0.0
+ 11
+621600.0
+ 21
+37995.0
+ 31
+0.0
+ 12
+603600.0
+ 22
+38205.0
+ 32
+0.0
+ 13
+621600.0
+ 23
+38205.0
+ 33
+0.0
+  0
+SOLID
+  5
+EC9
+330
+17
+100
+AcDbEntity
+  8
+Ригели
+100
+AcDbTrace
+ 10
+603600.0
+ 20
+43995.0
+ 30
+0.0
+ 11
+621600.0
+ 21
+43995.0
+ 31
+0.0
+ 12
+603600.0
+ 22
+44205.0
+ 32
+0.0
+ 13
+621600.0
+ 23
+44205.0
+ 33
+0.0
+  0
+LWPOLYLINE
+  5
+ECA
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+603620.0
+ 20
+32215.0
+ 10
+605080.0
+ 20
+32215.0
+ 10
+605080.0
+ 20
+37985.0
+ 10
+603620.0
+ 20
+37985.0
+  0
+LINE
+  5
+ECB
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+604350.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+604350.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+ECC
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+604458.0
+ 20
+36060.0
+ 10
+604350.0
+ 20
+36300.0
+ 10
+604242.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+ECD
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+603620.0
+ 20
+38215.0
+ 10
+605080.0
+ 20
+38215.0
+ 10
+605080.0
+ 20
+43985.0
+ 10
+603620.0
+ 20
+43985.0
+  0
+LINE
+  5
+ECE
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+604350.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+604350.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+ECF
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+604458.0
+ 20
+42060.0
+ 10
+604350.0
+ 20
+42300.0
+ 10
+604242.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+ED0
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+605120.0
+ 20
+32215.0
+ 10
+606580.0
+ 20
+32215.0
+ 10
+606580.0
+ 20
+37985.0
+ 10
+605120.0
+ 20
+37985.0
+  0
+LINE
+  5
+ED1
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+605850.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+605850.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+ED2
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+605958.0
+ 20
+36060.0
+ 10
+605850.0
+ 20
+36300.0
+ 10
+605742.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+ED3
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+605120.0
+ 20
+38215.0
+ 10
+606580.0
+ 20
+38215.0
+ 10
+606580.0
+ 20
+43985.0
+ 10
+605120.0
+ 20
+43985.0
+  0
+LINE
+  5
+ED4
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+605850.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+605850.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+ED5
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+605958.0
+ 20
+42060.0
+ 10
+605850.0
+ 20
+42300.0
+ 10
+605742.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+ED6
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+606620.0
+ 20
+32215.0
+ 10
+608080.0
+ 20
+32215.0
+ 10
+608080.0
+ 20
+37985.0
+ 10
+606620.0
+ 20
+37985.0
+  0
+LINE
+  5
+ED7
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+607350.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+607350.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+ED8
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+607458.0
+ 20
+36060.0
+ 10
+607350.0
+ 20
+36300.0
+ 10
+607242.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+ED9
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+606620.0
+ 20
+38215.0
+ 10
+608080.0
+ 20
+38215.0
+ 10
+608080.0
+ 20
+43985.0
+ 10
+606620.0
+ 20
+43985.0
+  0
+LINE
+  5
+EDA
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+607350.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+607350.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+EDB
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+607458.0
+ 20
+42060.0
+ 10
+607350.0
+ 20
+42300.0
+ 10
+607242.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+EDC
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+608120.0
+ 20
+32215.0
+ 10
+609580.0
+ 20
+32215.0
+ 10
+609580.0
+ 20
+37985.0
+ 10
+608120.0
+ 20
+37985.0
+  0
+LINE
+  5
+EDD
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+608850.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+608850.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+EDE
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+608958.0
+ 20
+36060.0
+ 10
+608850.0
+ 20
+36300.0
+ 10
+608742.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+EDF
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+608120.0
+ 20
+38215.0
+ 10
+609580.0
+ 20
+38215.0
+ 10
+609580.0
+ 20
+43985.0
+ 10
+608120.0
+ 20
+43985.0
+  0
+LINE
+  5
+EE0
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+608850.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+608850.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+EE1
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+608958.0
+ 20
+42060.0
+ 10
+608850.0
+ 20
+42300.0
+ 10
+608742.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+EE2
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+609620.0
+ 20
+32215.0
+ 10
+611080.0
+ 20
+32215.0
+ 10
+611080.0
+ 20
+37985.0
+ 10
+609620.0
+ 20
+37985.0
+  0
+LINE
+  5
+EE3
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+610350.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+610350.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+EE4
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+610458.0
+ 20
+36060.0
+ 10
+610350.0
+ 20
+36300.0
+ 10
+610242.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+EE5
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+609620.0
+ 20
+38215.0
+ 10
+611080.0
+ 20
+38215.0
+ 10
+611080.0
+ 20
+43985.0
+ 10
+609620.0
+ 20
+43985.0
+  0
+LINE
+  5
+EE6
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+610350.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+610350.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+EE7
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+610458.0
+ 20
+42060.0
+ 10
+610350.0
+ 20
+42300.0
+ 10
+610242.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+EE8
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+611120.0
+ 20
+32215.0
+ 10
+612580.0
+ 20
+32215.0
+ 10
+612580.0
+ 20
+37985.0
+ 10
+611120.0
+ 20
+37985.0
+  0
+LINE
+  5
+EE9
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+611850.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+611850.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+EEA
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+611958.0
+ 20
+36060.0
+ 10
+611850.0
+ 20
+36300.0
+ 10
+611742.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+EEB
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+611120.0
+ 20
+38215.0
+ 10
+612580.0
+ 20
+38215.0
+ 10
+612580.0
+ 20
+43985.0
+ 10
+611120.0
+ 20
+43985.0
+  0
+LINE
+  5
+EEC
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+611850.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+611850.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+EED
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+611958.0
+ 20
+42060.0
+ 10
+611850.0
+ 20
+42300.0
+ 10
+611742.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+EEE
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+612620.0
+ 20
+38215.0
+ 10
+614080.0
+ 20
+38215.0
+ 10
+614080.0
+ 20
+43985.0
+ 10
+612620.0
+ 20
+43985.0
+  0
+LINE
+  5
+EEF
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+613350.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+613350.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+EF0
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+613458.0
+ 20
+42060.0
+ 10
+613350.0
+ 20
+42300.0
+ 10
+613242.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+EF1
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+614120.0
+ 20
+38215.0
+ 10
+615580.0
+ 20
+38215.0
+ 10
+615580.0
+ 20
+43985.0
+ 10
+614120.0
+ 20
+43985.0
+  0
+LINE
+  5
+EF2
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+614850.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+614850.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+EF3
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+614958.0
+ 20
+42060.0
+ 10
+614850.0
+ 20
+42300.0
+ 10
+614742.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+EF4
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+615620.0
+ 20
+32215.0
+ 10
+617080.0
+ 20
+32215.0
+ 10
+617080.0
+ 20
+37985.0
+ 10
+615620.0
+ 20
+37985.0
+  0
+LINE
+  5
+EF5
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+616350.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+616350.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+EF6
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+616458.0
+ 20
+36060.0
+ 10
+616350.0
+ 20
+36300.0
+ 10
+616242.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+EF7
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+615620.0
+ 20
+38215.0
+ 10
+617080.0
+ 20
+38215.0
+ 10
+617080.0
+ 20
+43985.0
+ 10
+615620.0
+ 20
+43985.0
+  0
+LINE
+  5
+EF8
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+616350.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+616350.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+EF9
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+616458.0
+ 20
+42060.0
+ 10
+616350.0
+ 20
+42300.0
+ 10
+616242.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+EFA
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+617120.0
+ 20
+32215.0
+ 10
+618580.0
+ 20
+32215.0
+ 10
+618580.0
+ 20
+37985.0
+ 10
+617120.0
+ 20
+37985.0
+  0
+LINE
+  5
+EFB
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+617850.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+617850.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+EFC
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+617958.0
+ 20
+36060.0
+ 10
+617850.0
+ 20
+36300.0
+ 10
+617742.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+EFD
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+617120.0
+ 20
+38215.0
+ 10
+618580.0
+ 20
+38215.0
+ 10
+618580.0
+ 20
+43985.0
+ 10
+617120.0
+ 20
+43985.0
+  0
+LINE
+  5
+EFE
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+617850.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+617850.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+EFF
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+617958.0
+ 20
+42060.0
+ 10
+617850.0
+ 20
+42300.0
+ 10
+617742.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+F00
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+618620.0
+ 20
+32215.0
+ 10
+620080.0
+ 20
+32215.0
+ 10
+620080.0
+ 20
+37985.0
+ 10
+618620.0
+ 20
+37985.0
+  0
+LINE
+  5
+F01
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+619350.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+619350.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+F02
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+619458.0
+ 20
+36060.0
+ 10
+619350.0
+ 20
+36300.0
+ 10
+619242.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+F03
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+618620.0
+ 20
+38215.0
+ 10
+620080.0
+ 20
+38215.0
+ 10
+620080.0
+ 20
+43985.0
+ 10
+618620.0
+ 20
+43985.0
+  0
+LINE
+  5
+F04
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+619350.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+619350.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+F05
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+619458.0
+ 20
+42060.0
+ 10
+619350.0
+ 20
+42300.0
+ 10
+619242.0
+ 20
+42060.0
+  0
+LWPOLYLINE
+  5
+F06
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+620120.0
+ 20
+32215.0
+ 10
+621580.0
+ 20
+32215.0
+ 10
+621580.0
+ 20
+37985.0
+ 10
+620120.0
+ 20
+37985.0
+  0
+LINE
+  5
+F07
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+620850.0
+ 20
+34000.0
+ 30
+0.0
+ 11
+620850.0
+ 21
+36300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+F08
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+620958.0
+ 20
+36060.0
+ 10
+620850.0
+ 20
+36300.0
+ 10
+620742.0
+ 20
+36060.0
+  0
+LWPOLYLINE
+  5
+F09
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+620120.0
+ 20
+38215.0
+ 10
+621580.0
+ 20
+38215.0
+ 10
+621580.0
+ 20
+43985.0
+ 10
+620120.0
+ 20
+43985.0
+  0
+LINE
+  5
+F0A
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+620850.0
+ 20
+40000.0
+ 30
+0.0
+ 11
+620850.0
+ 21
+42300.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+F0B
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+620958.0
+ 20
+42060.0
+ 10
+620850.0
+ 20
+42300.0
+ 10
+620742.0
+ 20
+42060.0
+  0
+SOLID
+  5
+F0C
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+603440.0
+ 20
+31940.0
+ 30
+0.0
+ 11
+603760.0
+ 21
+31940.0
+ 31
+0.0
+ 12
+603440.0
+ 22
+32260.0
+ 32
+0.0
+ 13
+603760.0
+ 23
+32260.0
+ 33
+0.0
+  0
+SOLID
+  5
+F0D
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+603440.0
+ 20
+37940.0
+ 30
+0.0
+ 11
+603760.0
+ 21
+37940.0
+ 31
+0.0
+ 12
+603440.0
+ 22
+38260.0
+ 32
+0.0
+ 13
+603760.0
+ 23
+38260.0
+ 33
+0.0
+  0
+SOLID
+  5
+F0E
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+603440.0
+ 20
+43940.0
+ 30
+0.0
+ 11
+603760.0
+ 21
+43940.0
+ 31
+0.0
+ 12
+603440.0
+ 22
+44260.0
+ 32
+0.0
+ 13
+603760.0
+ 23
+44260.0
+ 33
+0.0
+  0
+SOLID
+  5
+F0F
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+609440.0
+ 20
+31940.0
+ 30
+0.0
+ 11
+609760.0
+ 21
+31940.0
+ 31
+0.0
+ 12
+609440.0
+ 22
+32260.0
+ 32
+0.0
+ 13
+609760.0
+ 23
+32260.0
+ 33
+0.0
+  0
+SOLID
+  5
+F10
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+609440.0
+ 20
+37940.0
+ 30
+0.0
+ 11
+609760.0
+ 21
+37940.0
+ 31
+0.0
+ 12
+609440.0
+ 22
+38260.0
+ 32
+0.0
+ 13
+609760.0
+ 23
+38260.0
+ 33
+0.0
+  0
+SOLID
+  5
+F11
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+609440.0
+ 20
+43940.0
+ 30
+0.0
+ 11
+609760.0
+ 21
+43940.0
+ 31
+0.0
+ 12
+609440.0
+ 22
+44260.0
+ 32
+0.0
+ 13
+609760.0
+ 23
+44260.0
+ 33
+0.0
+  0
+SOLID
+  5
+F12
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+615440.0
+ 20
+31940.0
+ 30
+0.0
+ 11
+615760.0
+ 21
+31940.0
+ 31
+0.0
+ 12
+615440.0
+ 22
+32260.0
+ 32
+0.0
+ 13
+615760.0
+ 23
+32260.0
+ 33
+0.0
+  0
+SOLID
+  5
+F13
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+615440.0
+ 20
+37940.0
+ 30
+0.0
+ 11
+615760.0
+ 21
+37940.0
+ 31
+0.0
+ 12
+615440.0
+ 22
+38260.0
+ 32
+0.0
+ 13
+615760.0
+ 23
+38260.0
+ 33
+0.0
+  0
+SOLID
+  5
+F14
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+615440.0
+ 20
+43940.0
+ 30
+0.0
+ 11
+615760.0
+ 21
+43940.0
+ 31
+0.0
+ 12
+615440.0
+ 22
+44260.0
+ 32
+0.0
+ 13
+615760.0
+ 23
+44260.0
+ 33
+0.0
+  0
+SOLID
+  5
+F15
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+621440.0
+ 20
+31940.0
+ 30
+0.0
+ 11
+621760.0
+ 21
+31940.0
+ 31
+0.0
+ 12
+621440.0
+ 22
+32260.0
+ 32
+0.0
+ 13
+621760.0
+ 23
+32260.0
+ 33
+0.0
+  0
+SOLID
+  5
+F16
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+621440.0
+ 20
+37940.0
+ 30
+0.0
+ 11
+621760.0
+ 21
+37940.0
+ 31
+0.0
+ 12
+621440.0
+ 22
+38260.0
+ 32
+0.0
+ 13
+621760.0
+ 23
+38260.0
+ 33
+0.0
+  0
+SOLID
+  5
+F17
+330
+17
+100
+AcDbEntity
+  8
+Колонны
+100
+AcDbTrace
+ 10
+621440.0
+ 20
+43940.0
+ 30
+0.0
+ 11
+621760.0
+ 21
+43940.0
+ 31
+0.0
+ 12
+621440.0
+ 22
+44260.0
+ 32
+0.0
+ 13
+621760.0
+ 23
+44260.0
+ 33
+0.0
+  0
+LWPOLYLINE
+  5
+F18
+330
+17
+100
+AcDbEntity
+  8
+Разрезы
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+612600.0
+ 20
+32100.0
+ 10
+615600.0
+ 20
+32100.0
+ 10
+615600.0
+ 20
+38100.0
+ 10
+612600.0
+ 20
+38100.0
+  0
+SOLID
+  5
+F19
+330
+17
+100
+AcDbEntity
+  8
+Ригели
+100
+AcDbTrace
+ 10
+612530.0
+ 20
+32180.0
+ 30
+0.0
+ 11
+612670.0
+ 21
+32180.0
+ 31
+0.0
+ 12
+612530.0
+ 22
+38020.0
+ 32
+0.0
+ 13
+612670.0
+ 23
+38020.0
+ 33
+0.0
+  0
+SOLID
+  5
+F1A
+330
+17
+100
+AcDbEntity
+  8
+Ригели
+100
+AcDbTrace
+ 10
+615530.0
+ 20
+32180.0
+ 30
+0.0
+ 11
+615670.0
+ 21
+32180.0
+ 31
+0.0
+ 12
+615530.0
+ 22
+38020.0
+ 32
+0.0
+ 13
+615670.0
+ 23
+38020.0
+ 33
+0.0
+  0
+LINE
+  5
+F1B
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbLine
+ 10
+612600.0
+ 20
+32100.0
+ 30
+0.0
+ 11
+615600.0
+ 21
+38100.0
+ 31
+0.0
+  0
+LINE
+  5
+F1C
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbLine
+ 10
+612600.0
+ 20
+38100.0
+ 30
+0.0
+ 11
+615600.0
+ 21
+32100.0
+ 31
+0.0
+  0
+TEXT
+  5
+F1D
 330
 17
 100
@@ -106003,21 +112589,325 @@ AcDbEntity
 100
 AcDbText
  10
-600500.0
+614100.0
  20
-45500.0
+32760.0
+ 30
+0.0
+ 40
+500.0
+  1
+ЛП
+  7
+Заголовок
+ 72
+1
+ 11
+614100.0
+ 21
+32760.0
+ 31
+0.0
+100
+AcDbText
+  0
+DIMENSION
+  5
+F1E
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbDimension
+280
+0
+  2
+*D28
+  3
+Размер_100
+ 10
+603600.0
+ 20
+29800.0
+ 30
+0.0
+ 11
+612600.0
+ 21
+30045.0
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+603600.0
+ 23
+32100.0
+ 33
+0.0
+ 14
+621600.0
+ 24
+32100.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+  0
+DIMENSION
+  5
+F2D
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbDimension
+280
+0
+  2
+*D29
+  3
+Размер_100
+ 10
+603600.0
+ 20
+31000.0
+ 30
+0.0
+ 11
+606600.0
+ 21
+31245.0
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+603600.0
+ 23
+32100.0
+ 33
+0.0
+ 14
+609600.0
+ 24
+32100.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+  0
+DIMENSION
+  5
+F3C
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbDimension
+280
+0
+  2
+*D30
+  3
+Размер_100
+ 10
+609600.0
+ 20
+31000.0
+ 30
+0.0
+ 11
+612600.0
+ 21
+31245.0
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+609600.0
+ 23
+32100.0
+ 33
+0.0
+ 14
+615600.0
+ 24
+32100.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+  0
+DIMENSION
+  5
+F4B
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbDimension
+280
+0
+  2
+*D31
+  3
+Размер_100
+ 10
+615600.0
+ 20
+31000.0
+ 30
+0.0
+ 11
+618600.0
+ 21
+31245.0
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+615600.0
+ 23
+32100.0
+ 33
+0.0
+ 14
+621600.0
+ 24
+32100.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+  0
+DIMENSION
+  5
+F5A
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbDimension
+280
+0
+  2
+*D32
+  3
+Размер_100
+ 10
+599800.0
+ 20
+32100.0
+ 30
+0.0
+ 11
+599555.0
+ 21
+38100.0
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+603600.0
+ 23
+32100.0
+ 33
+0.0
+ 14
+603600.0
+ 24
+44100.0
+ 34
+0.0
+ 50
+90.0
+100
+AcDbRotatedDimension
+  0
+TEXT
+  5
+F69
+330
+17
+100
+AcDbEntity
+  8
+Заголовки
+100
+AcDbText
+ 10
+556800.0
+ 20
+24600.0
  30
 0.0
  40
 660.0
   1
-Принятые решения
+Условные обозначения
   7
 Заголовок
  11
-600500.0
+556800.0
  21
-45500.0
+24600.0
  31
 0.0
 100
@@ -106025,7 +112915,7 @@ AcDbText
   0
 LINE
   5
-E5B
+F6A
 330
 17
 100
@@ -106035,21 +112925,105 @@ AcDbEntity
 100
 AcDbLine
  10
-600500.0
+556800.0
  20
-45050.0
+24150.0
  30
 0.0
  11
-630500.0
+586800.0
  21
-45050.0
+24150.0
  31
 0.0
   0
+LWPOLYLINE
+  5
+F6B
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+557000.0
+ 20
+20850.0
+ 10
+559800.0
+ 20
+20850.0
+ 10
+559800.0
+ 20
+22050.0
+ 10
+557000.0
+ 20
+22050.0
+  0
+LINE
+  5
+F6C
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbLine
+ 10
+557450.0
+ 20
+21450.0
+ 30
+0.0
+ 11
+559410.0
+ 21
+21450.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+F6D
+330
+17
+100
+AcDbEntity
+  8
+Настил
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+559110.0
+ 20
+21315.0
+ 10
+559410.0
+ 20
+21450.0
+ 10
+559110.0
+ 20
+21585.0
+  0
 TEXT
   5
-E5C
+F6E
 330
 17
 100
@@ -106059,21 +113033,21 @@ AcDbEntity
 100
 AcDbText
  10
-600500.0
+561100.0
  20
-42700.0
+21800.0
  30
 0.0
  40
 590.0
   1
-Границы перекрытия
+Панель настила
   7
 Заголовок
  11
-600500.0
+561100.0
  21
-42700.0
+21800.0
  31
 0.0
 100
@@ -106081,7 +113055,7 @@ AcDbText
   0
 TEXT
   5
-E5D
+F6F
 330
 17
 100
@@ -106091,61 +113065,65 @@ AcDbEntity
 100
 AcDbText
  10
-600500.0
+561100.0
  20
-41640.0
+20740.0
  30
 0.0
  40
 455.0
   1
-Оси 1–4 / А–В соответствуют трёхэтажной части корпуса на разрезе 1–1. Для отметок +3,000 и +6,000
+Прямоугольник со стрелкой. Стрелка показывает направление пролёта между опорами.
   7
 Основной
  11
-600500.0
+561100.0
  21
-41640.0
+20740.0
  31
 0.0
 100
 AcDbText
   0
-TEXT
+SOLID
   5
-E5E
+F70
 330
 17
 100
 AcDbEntity
   8
-Текст
+Ригели
 100
-AcDbText
+AcDbTrace
  10
-600500.0
+557000.0
  20
-40840.0
+15780.0
  30
 0.0
- 40
-455.0
-  1
-принята одинаковая принципиальная схема.
-  7
-Основной
  11
-600500.0
+559800.0
  21
-40840.0
+15780.0
  31
 0.0
-100
-AcDbText
+ 12
+557000.0
+ 22
+16080.0
+ 32
+0.0
+ 13
+559800.0
+ 23
+16080.0
+ 33
+0.0
   0
 TEXT
   5
-E5F
+F71
 330
 17
 100
@@ -106155,21 +113133,21 @@ AcDbEntity
 100
 AcDbText
  10
-600500.0
+561100.0
  20
-37540.0
+16300.0
  30
 0.0
  40
 590.0
   1
-Раскладка
+Линия опирания
   7
 Заголовок
  11
-600500.0
+561100.0
  21
-37540.0
+16300.0
  31
 0.0
 100
@@ -106177,7 +113155,7 @@ AcDbText
   0
 TEXT
   5
-E60
+F72
 330
 17
 100
@@ -106187,181 +113165,21 @@ AcDbEntity
 100
 AcDbText
  10
-600500.0
+561100.0
  20
-36480.0
+15240.0
  30
 0.0
  40
 455.0
   1
-Многопустотные железобетонные панели серии 1.141-1, вып. 63 указаны в каталоге. Условные полосы
+Продольные ригели условно приняты по осям А, Б и В. Шаг линий опирания 6 000 мм.
   7
 Основной
  11
-600500.0
+561100.0
  21
-36480.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-E61
-330
-17
-100
-AcDbEntity
-  8
-Текст
-100
-AcDbText
- 10
-600500.0
- 20
-35680.0
- 30
-0.0
- 40
-455.0
-  1
-показывают направление пролёта между поперечными линиями опирания с шагом 6 м.
-  7
-Основной
- 11
-600500.0
- 21
-35680.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-E62
-330
-17
-100
-AcDbEntity
-  8
-Заголовки
-100
-AcDbText
- 10
-600500.0
- 20
-32380.0
- 30
-0.0
- 40
-590.0
-  1
-Лестница
-  7
-Заголовок
- 11
-600500.0
- 21
-32380.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-E63
-330
-17
-100
-AcDbEntity
-  8
-Текст
-100
-AcDbText
- 10
-600500.0
- 20
-31320.0
- 30
-0.0
- 40
-455.0
-  1
-В зоне лестничной клетки показан проём с условным обрамлением. Марки плит, длины опирания и
-  7
-Основной
- 11
-600500.0
- 21
-31320.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-E64
-330
-17
-100
-AcDbEntity
-  8
-Текст
-100
-AcDbText
- 10
-600500.0
- 20
-30520.0
- 30
-0.0
- 40
-455.0
-  1
-обрамление назначают по расчёту.
-  7
-Основной
- 11
-600500.0
- 21
-30520.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-E65
-330
-17
-100
-AcDbEntity
-  8
-Текст
-100
-AcDbText
- 10
-554850.0
- 20
-8600.0
- 30
-0.0
- 40
-470.0
-  1
-Учебная реконструкция по каталожным планам и разрезам. Раскладка и конструктивные узлы приняты ориентировочно. Для строительства необходим расчёт.
-  7
-Основной
- 11
-554850.0
- 21
-8600.0
+15240.0
  31
 0.0
 100
@@ -106369,7 +113187,911 @@ AcDbText
   0
 LWPOLYLINE
   5
-E66
+F73
+330
+17
+100
+AcDbEntity
+  8
+Разрезы
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+557000.0
+ 20
+9850.0
+ 10
+559800.0
+ 20
+9850.0
+ 10
+559800.0
+ 20
+11050.0
+ 10
+557000.0
+ 20
+11050.0
+  0
+LINE
+  5
+F74
+330
+17
+100
+AcDbEntity
+  8
+Детали
+100
+AcDbLine
+ 10
+557000.0
+ 20
+9850.0
+ 30
+0.0
+ 11
+559800.0
+ 21
+11050.0
+ 31
+0.0
+  0
+TEXT
+  5
+F75
+330
+17
+100
+AcDbEntity
+  8
+Заголовки
+100
+AcDbText
+ 10
+561100.0
+ 20
+10800.0
+ 30
+0.0
+ 40
+590.0
+  1
+ЛП — лестничный проём
+  7
+Заголовок
+ 11
+561100.0
+ 21
+10800.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+F76
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+561100.0
+ 20
+9740.0
+ 30
+0.0
+ 40
+455.0
+  1
+В пролёте А–Б оставлена зона под лестничные марши и площадки. Обрамление проёма
+  7
+Основной
+ 11
+561100.0
+ 21
+9740.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+F77
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+561100.0
+ 20
+8940.0
+ 30
+0.0
+ 40
+455.0
+  1
+показано условно.
+  7
+Основной
+ 11
+561100.0
+ 21
+8940.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+F78
+330
+17
+100
+AcDbEntity
+  8
+Заголовки
+100
+AcDbText
+ 10
+597300.0
+ 20
+24600.0
+ 30
+0.0
+ 40
+660.0
+  1
+Раскладка на один уровень
+  7
+Заголовок
+ 11
+597300.0
+ 21
+24600.0
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+F79
+330
+17
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+597300.0
+ 20
+24150.0
+ 30
+0.0
+ 11
+627300.0
+ 21
+24150.0
+ 31
+0.0
+  0
+TEXT
+  5
+F7A
+330
+17
+100
+AcDbEntity
+  8
+Марки
+100
+AcDbText
+ 10
+597560.0
+ 20
+21880.0
+ 30
+0.0
+ 40
+445.0
+  1
+Участок
+  7
+Заголовок
+ 11
+597560.0
+ 21
+21880.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+F7B
+330
+17
+100
+AcDbEntity
+  8
+Марки
+100
+AcDbText
+ 10
+614560.0
+ 20
+21880.0
+ 30
+0.0
+ 40
+445.0
+  1
+Модуль, мм
+  7
+Заголовок
+ 11
+614560.0
+ 21
+21880.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+F7C
+330
+17
+100
+AcDbEntity
+  8
+Марки
+100
+AcDbText
+ 10
+625060.0
+ 20
+21880.0
+ 30
+0.0
+ 40
+445.0
+  1
+Панелей
+  7
+Заголовок
+ 11
+625060.0
+ 21
+21880.0
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+F7D
+330
+17
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+597300.0
+ 20
+22500.0
+ 30
+0.0
+ 11
+631900.0
+ 21
+22500.0
+ 31
+0.0
+  0
+LINE
+  5
+F7E
+330
+17
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+597300.0
+ 20
+21440.0
+ 30
+0.0
+ 11
+631900.0
+ 21
+21440.0
+ 31
+0.0
+  0
+TEXT
+  5
+F7F
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+597560.0
+ 20
+20495.9
+ 30
+0.0
+ 40
+445.0
+  1
+А–Б, с проёмом
+  7
+Основной
+ 11
+597560.0
+ 21
+20495.9
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+F80
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+614560.0
+ 20
+20495.9
+ 30
+0.0
+ 40
+445.0
+  1
+6 000 × 1 500
+  7
+Основной
+ 11
+614560.0
+ 21
+20495.9
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+F81
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+625060.0
+ 20
+20495.9
+ 30
+0.0
+ 40
+445.0
+  1
+10
+  7
+Основной
+ 11
+625060.0
+ 21
+20495.9
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+F82
+330
+17
+100
+AcDbEntity
+  8
+Таблицы
+100
+AcDbLine
+ 10
+597300.0
+ 20
+19890.0
+ 30
+0.0
+ 11
+631900.0
+ 21
+19890.0
+ 31
+0.0
+  0
+TEXT
+  5
+F83
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+597560.0
+ 20
+18945.9
+ 30
+0.0
+ 40
+445.0
+  1
+Б–В
+  7
+Основной
+ 11
+597560.0
+ 21
+18945.9
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+F84
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+614560.0
+ 20
+18945.9
+ 30
+0.0
+ 40
+445.0
+  1
+6 000 × 1 500
+  7
+Основной
+ 11
+614560.0
+ 21
+18945.9
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+F85
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+625060.0
+ 20
+18945.9
+ 30
+0.0
+ 40
+445.0
+  1
+12
+  7
+Основной
+ 11
+625060.0
+ 21
+18945.9
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+F86
+330
+17
+100
+AcDbEntity
+  8
+Таблицы
+100
+AcDbLine
+ 10
+597300.0
+ 20
+18340.0
+ 30
+0.0
+ 11
+631900.0
+ 21
+18340.0
+ 31
+0.0
+  0
+TEXT
+  5
+F87
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+597560.0
+ 20
+17395.9
+ 30
+0.0
+ 40
+445.0
+  1
+Итого на уровень
+  7
+Основной
+ 11
+597560.0
+ 21
+17395.9
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+F88
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+614560.0
+ 20
+17395.9
+ 30
+0.0
+ 40
+445.0
+  1
+—
+  7
+Основной
+ 11
+614560.0
+ 21
+17395.9
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+F89
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+625060.0
+ 20
+17395.9
+ 30
+0.0
+ 40
+445.0
+  1
+22
+  7
+Основной
+ 11
+625060.0
+ 21
+17395.9
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+F8A
+330
+17
+100
+AcDbEntity
+  8
+Таблицы
+100
+AcDbLine
+ 10
+597300.0
+ 20
+16790.0
+ 30
+0.0
+ 11
+631900.0
+ 21
+16790.0
+ 31
+0.0
+  0
+LINE
+  5
+F8B
+330
+17
+100
+AcDbEntity
+  8
+Таблицы
+100
+AcDbLine
+ 10
+597300.0
+ 20
+22500.0
+ 30
+0.0
+ 11
+597300.0
+ 21
+16790.0
+ 31
+0.0
+  0
+LINE
+  5
+F8C
+330
+17
+100
+AcDbEntity
+  8
+Таблицы
+100
+AcDbLine
+ 10
+614300.0
+ 20
+22500.0
+ 30
+0.0
+ 11
+614300.0
+ 21
+16790.0
+ 31
+0.0
+  0
+LINE
+  5
+F8D
+330
+17
+100
+AcDbEntity
+  8
+Таблицы
+100
+AcDbLine
+ 10
+624800.0
+ 20
+22500.0
+ 30
+0.0
+ 11
+624800.0
+ 21
+16790.0
+ 31
+0.0
+  0
+LINE
+  5
+F8E
+330
+17
+100
+AcDbEntity
+  8
+Таблицы
+100
+AcDbLine
+ 10
+631900.0
+ 20
+22500.0
+ 30
+0.0
+ 11
+631900.0
+ 21
+16790.0
+ 31
+0.0
+  0
+TEXT
+  5
+F8F
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+597300.0
+ 20
+14500.0
+ 30
+0.0
+ 40
+475.0
+  1
+Междуэтажное перекрытие занимает оси 1–4 / А–В трёхэтажной части. По каталогу применены
+  7
+Основной
+ 11
+597300.0
+ 21
+14500.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+F90
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+597300.0
+ 20
+13660.0
+ 30
+0.0
+ 40
+475.0
+  1
+многопустотные панели серии 1.141-1, вып. 63. Раскладка и модуль приняты для курсовой.
+  7
+Основной
+ 11
+597300.0
+ 21
+13660.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+F91
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+597300.0
+ 20
+9400.0
+ 30
+0.0
+ 40
+435.0
+  1
+Заводские марки, фактические длины панелей, опирание и обрамление лестницы уточняются расчётом.
+  7
+Основной
+ 11
+597300.0
+ 21
+9400.0
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+F92
 330
 17
 100
@@ -106401,7 +114123,7 @@ AcDbPolyline
   0
 TEXT
   5
-E67
+F93
 330
 17
 100
@@ -106433,7 +114155,7 @@ AcDbText
   0
 TEXT
   5
-E68
+F94
 330
 17
 100
@@ -106465,7 +114187,7 @@ AcDbText
   0
 TEXT
   5
-E69
+F95
 330
 17
 100
@@ -106499,7 +114221,7 @@ AcDbText
   0
 TEXT
   5
-E6A
+F96
 330
 17
 100
@@ -106533,7 +114255,7 @@ AcDbText
   0
 LINE
   5
-E6B
+F97
 330
 17
 100
@@ -106557,7 +114279,7 @@ AcDbLine
   0
 LINE
   5
-E6C
+F98
 330
 17
 100
@@ -106581,7 +114303,7 @@ AcDbLine
   0
 TEXT
   5
-E6D
+F99
 330
 17
 100
@@ -106613,7 +114335,7 @@ AcDbText
   0
 TEXT
   5
-E6E
+F9A
 330
 17
 100
@@ -106645,7 +114367,7 @@ AcDbText
   0
 TEXT
   5
-E6F
+F9B
 330
 17
 100
@@ -106679,7 +114401,7 @@ AcDbText
   0
 TEXT
   5
-E70
+F9C
 330
 17
 100
@@ -106697,7 +114419,7 @@ AcDbText
  40
 325.0
   1
-Источник — Строительный каталог, часть 2, типовой проект 401-2-45.87, с. 1, 2, 4.
+Источник — Строительный каталог, часть 2, типовой проект 401-2-45.87, с. 1, 4.
   7
 Основной
  11
@@ -106711,7 +114433,7 @@ AcDbText
   0
 LINE
   5
-E77
+FA3
 330
 17
 100
@@ -106721,21 +114443,21 @@ AcDbEntity
 100
 AcDbLine
  10
-646600.0
+646800.0
  20
-50250.0
+49850.0
  30
 0.0
  11
-647900.0
+648100.0
  21
-50250.0
+49850.0
  31
 0.0
   0
 TEXT
   5
-E78
+FA4
 330
 17
 100
@@ -106745,21 +114467,21 @@ AcDbEntity
 100
 AcDbText
  10
-648300.0
+648500.0
  20
-50060.0
+49660.0
  30
 0.0
  40
 680.0
   1
-Скаты и направления стока
+План скатов и водоотвода
   7
 Заголовок
  11
-648300.0
+648500.0
  21
-50060.0
+49660.0
  31
 0.0
 100
@@ -106767,7 +114489,7 @@ AcDbText
   0
 LINE
   5
-E79
+FA5
 330
 17
 100
@@ -106777,13 +114499,13 @@ AcDbEntity
 100
 AcDbLine
  10
-652500.0
+652400.0
  20
 15090.0
  30
 0.0
  11
-652500.0
+652400.0
  21
 42880.0
  31
@@ -106791,7 +114513,7 @@ AcDbLine
   0
 CIRCLE
   5
-E7A
+FA6
 330
 17
 100
@@ -106801,7 +114523,7 @@ AcDbEntity
 100
 AcDbCircle
  10
-652500.0
+652400.0
  20
 14660.0
  30
@@ -106811,7 +114533,7 @@ AcDbCircle
   0
 TEXT
   5
-E7B
+FA7
 330
 17
 100
@@ -106821,7 +114543,7 @@ AcDbEntity
 100
 AcDbText
  10
-652500.0
+652400.0
  20
 14660.0
  30
@@ -106835,7 +114557,7 @@ AcDbText
  72
 1
  11
-652500.0
+652400.0
  21
 14660.0
  31
@@ -106847,7 +114569,7 @@ AcDbText
   0
 LINE
   5
-E7C
+FA8
 330
 17
 100
@@ -106857,13 +114579,13 @@ AcDbEntity
 100
 AcDbLine
  10
-658500.0
+658400.0
  20
 15090.0
  30
 0.0
  11
-658500.0
+658400.0
  21
 42880.0
  31
@@ -106871,7 +114593,7 @@ AcDbLine
   0
 CIRCLE
   5
-E7D
+FA9
 330
 17
 100
@@ -106881,7 +114603,7 @@ AcDbEntity
 100
 AcDbCircle
  10
-658500.0
+658400.0
  20
 14660.0
  30
@@ -106891,7 +114613,7 @@ AcDbCircle
   0
 TEXT
   5
-E7E
+FAA
 330
 17
 100
@@ -106901,7 +114623,7 @@ AcDbEntity
 100
 AcDbText
  10
-658500.0
+658400.0
  20
 14660.0
  30
@@ -106915,7 +114637,7 @@ AcDbText
  72
 1
  11
-658500.0
+658400.0
  21
 14660.0
  31
@@ -106927,7 +114649,7 @@ AcDbText
   0
 LINE
   5
-E7F
+FAB
 330
 17
 100
@@ -106937,13 +114659,13 @@ AcDbEntity
 100
 AcDbLine
  10
-664500.0
+664400.0
  20
 15090.0
  30
 0.0
  11
-664500.0
+664400.0
  21
 42880.0
  31
@@ -106951,7 +114673,7 @@ AcDbLine
   0
 CIRCLE
   5
-E80
+FAC
 330
 17
 100
@@ -106961,7 +114683,7 @@ AcDbEntity
 100
 AcDbCircle
  10
-664500.0
+664400.0
  20
 14660.0
  30
@@ -106971,7 +114693,7 @@ AcDbCircle
   0
 TEXT
   5
-E81
+FAD
 330
 17
 100
@@ -106981,7 +114703,7 @@ AcDbEntity
 100
 AcDbText
  10
-664500.0
+664400.0
  20
 14660.0
  30
@@ -106995,7 +114717,7 @@ AcDbText
  72
 1
  11
-664500.0
+664400.0
  21
 14660.0
  31
@@ -107007,7 +114729,7 @@ AcDbText
   0
 LINE
   5
-E82
+FAE
 330
 17
 100
@@ -107017,13 +114739,13 @@ AcDbEntity
 100
 AcDbLine
  10
-670500.0
+670400.0
  20
 15090.0
  30
 0.0
  11
-670500.0
+670400.0
  21
 42880.0
  31
@@ -107031,7 +114753,7 @@ AcDbLine
   0
 CIRCLE
   5
-E83
+FAF
 330
 17
 100
@@ -107041,7 +114763,7 @@ AcDbEntity
 100
 AcDbCircle
  10
-670500.0
+670400.0
  20
 14660.0
  30
@@ -107051,7 +114773,7 @@ AcDbCircle
   0
 TEXT
   5
-E84
+FB0
 330
 17
 100
@@ -107061,7 +114783,7 @@ AcDbEntity
 100
 AcDbText
  10
-670500.0
+670400.0
  20
 14660.0
  30
@@ -107075,7 +114797,7 @@ AcDbText
  72
 1
  11
-670500.0
+670400.0
  21
 14660.0
  31
@@ -107087,7 +114809,7 @@ AcDbText
   0
 LINE
   5
-E85
+FB1
 330
 17
 100
@@ -107097,13 +114819,13 @@ AcDbEntity
 100
 AcDbLine
  10
-676500.0
+676400.0
  20
 15090.0
  30
 0.0
  11
-676500.0
+676400.0
  21
 42880.0
  31
@@ -107111,7 +114833,7 @@ AcDbLine
   0
 CIRCLE
   5
-E86
+FB2
 330
 17
 100
@@ -107121,7 +114843,7 @@ AcDbEntity
 100
 AcDbCircle
  10
-676500.0
+676400.0
  20
 14660.0
  30
@@ -107131,7 +114853,7 @@ AcDbCircle
   0
 TEXT
   5
-E87
+FB3
 330
 17
 100
@@ -107141,7 +114863,7 @@ AcDbEntity
 100
 AcDbText
  10
-676500.0
+676400.0
  20
 14660.0
  30
@@ -107155,7 +114877,7 @@ AcDbText
  72
 1
  11
-676500.0
+676400.0
  21
 14660.0
  31
@@ -107167,7 +114889,7 @@ AcDbText
   0
 LINE
   5
-E88
+FB4
 330
 17
 100
@@ -107177,13 +114899,13 @@ AcDbEntity
 100
 AcDbLine
  10
-682500.0
+682400.0
  20
 15090.0
  30
 0.0
  11
-682500.0
+682400.0
  21
 42880.0
  31
@@ -107191,7 +114913,7 @@ AcDbLine
   0
 CIRCLE
   5
-E89
+FB5
 330
 17
 100
@@ -107201,7 +114923,7 @@ AcDbEntity
 100
 AcDbCircle
  10
-682500.0
+682400.0
  20
 14660.0
  30
@@ -107211,7 +114933,7 @@ AcDbCircle
   0
 TEXT
   5
-E8A
+FB6
 330
 17
 100
@@ -107221,7 +114943,7 @@ AcDbEntity
 100
 AcDbText
  10
-682500.0
+682400.0
  20
 14660.0
  30
@@ -107235,7 +114957,7 @@ AcDbText
  72
 1
  11
-682500.0
+682400.0
  21
 14660.0
  31
@@ -107247,7 +114969,7 @@ AcDbText
   0
 LINE
   5
-E8B
+FB7
 330
 17
 100
@@ -107257,13 +114979,13 @@ AcDbEntity
 100
 AcDbLine
  10
-688500.0
+688400.0
  20
 15090.0
  30
 0.0
  11
-688500.0
+688400.0
  21
 42880.0
  31
@@ -107271,7 +114993,7 @@ AcDbLine
   0
 CIRCLE
   5
-E8C
+FB8
 330
 17
 100
@@ -107281,7 +115003,7 @@ AcDbEntity
 100
 AcDbCircle
  10
-688500.0
+688400.0
  20
 14660.0
  30
@@ -107291,7 +115013,7 @@ AcDbCircle
   0
 TEXT
   5
-E8D
+FB9
 330
 17
 100
@@ -107301,7 +115023,7 @@ AcDbEntity
 100
 AcDbText
  10
-688500.0
+688400.0
  20
 14660.0
  30
@@ -107315,7 +115037,7 @@ AcDbText
  72
 1
  11
-688500.0
+688400.0
  21
 14660.0
  31
@@ -107327,7 +115049,7 @@ AcDbText
   0
 LINE
   5
-E8E
+FBA
 330
 17
 100
@@ -107337,13 +115059,13 @@ AcDbEntity
 100
 AcDbLine
  10
-650530.0
+650430.0
  20
 18000.0
  30
 0.0
  11
-688950.0
+688850.0
  21
 18000.0
  31
@@ -107351,7 +115073,7 @@ AcDbLine
   0
 CIRCLE
   5
-E8F
+FBB
 330
 17
 100
@@ -107361,7 +115083,7 @@ AcDbEntity
 100
 AcDbCircle
  10
-650080.0
+649980.0
  20
 18000.0
  30
@@ -107371,7 +115093,7 @@ AcDbCircle
   0
 TEXT
   5
-E90
+FBC
 330
 17
 100
@@ -107381,7 +115103,7 @@ AcDbEntity
 100
 AcDbText
  10
-650080.0
+649980.0
  20
 18000.0
  30
@@ -107395,7 +115117,7 @@ AcDbText
  72
 1
  11
-650080.0
+649980.0
  21
 18000.0
  31
@@ -107407,7 +115129,7 @@ AcDbText
   0
 LINE
   5
-E91
+FBD
 330
 17
 100
@@ -107417,13 +115139,13 @@ AcDbEntity
 100
 AcDbLine
  10
-650530.0
+650430.0
  20
 24000.0
  30
 0.0
  11
-688950.0
+688850.0
  21
 24000.0
  31
@@ -107431,7 +115153,7 @@ AcDbLine
   0
 CIRCLE
   5
-E92
+FBE
 330
 17
 100
@@ -107441,7 +115163,7 @@ AcDbEntity
 100
 AcDbCircle
  10
-650080.0
+649980.0
  20
 24000.0
  30
@@ -107451,7 +115173,7 @@ AcDbCircle
   0
 TEXT
   5
-E93
+FBF
 330
 17
 100
@@ -107461,7 +115183,7 @@ AcDbEntity
 100
 AcDbText
  10
-650080.0
+649980.0
  20
 24000.0
  30
@@ -107475,7 +115197,7 @@ AcDbText
  72
 1
  11
-650080.0
+649980.0
  21
 24000.0
  31
@@ -107487,7 +115209,7 @@ AcDbText
   0
 LINE
   5
-E94
+FC0
 330
 17
 100
@@ -107497,13 +115219,13 @@ AcDbEntity
 100
 AcDbLine
  10
-650530.0
+650430.0
  20
 30000.0
  30
 0.0
  11
-688950.0
+688850.0
  21
 30000.0
  31
@@ -107511,7 +115233,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-E95
+FC1
 330
 17
 100
@@ -107525,21 +115247,21 @@ AcDbPolyline
  70
 0
  10
-650530.0
+650430.0
  20
 29450.0
  10
-650960.0
+650860.0
  20
 29450.0
  10
-651300.0
+651200.0
  20
 30000.0
   0
 CIRCLE
   5
-E96
+FC2
 330
 17
 100
@@ -107549,7 +115271,7 @@ AcDbEntity
 100
 AcDbCircle
  10
-650080.0
+649980.0
  20
 29450.0
  30
@@ -107559,7 +115281,7 @@ AcDbCircle
   0
 TEXT
   5
-E97
+FC3
 330
 17
 100
@@ -107569,7 +115291,7 @@ AcDbEntity
 100
 AcDbText
  10
-650080.0
+649980.0
  20
 29450.0
  30
@@ -107583,7 +115305,7 @@ AcDbText
  72
 1
  11
-650080.0
+649980.0
  21
 29450.0
  31
@@ -107595,7 +115317,7 @@ AcDbText
   0
 LINE
   5
-E98
+FC4
 330
 17
 100
@@ -107605,13 +115327,13 @@ AcDbEntity
 100
 AcDbLine
  10
-649250.0
+649150.0
  20
 30400.0
  30
 0.0
  11
-688950.0
+688850.0
  21
 30400.0
  31
@@ -107619,7 +115341,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-E99
+FC5
 330
 17
 100
@@ -107633,21 +115355,21 @@ AcDbPolyline
  70
 0
  10
-649250.0
+649150.0
  20
-30950.0
+31000.0
  10
-649680.0
+649580.0
  20
-30950.0
+31000.0
  10
-650020.0
+649920.0
  20
 30400.0
   0
 CIRCLE
   5
-E9A
+FC6
 330
 17
 100
@@ -107657,9 +115379,9 @@ AcDbEntity
 100
 AcDbCircle
  10
-648800.0
+648700.0
  20
-30950.0
+31000.0
  30
 0.0
  40
@@ -107667,7 +115389,7 @@ AcDbCircle
   0
 TEXT
   5
-E9B
+FC7
 330
 17
 100
@@ -107677,9 +115399,9 @@ AcDbEntity
 100
 AcDbText
  10
-648800.0
+648700.0
  20
-30950.0
+31000.0
  30
 0.0
  40
@@ -107691,9 +115413,9 @@ AcDbText
  72
 1
  11
-648800.0
+648700.0
  21
-30950.0
+31000.0
  31
 0.0
 100
@@ -107703,7 +115425,7 @@ AcDbText
   0
 LINE
   5
-E9C
+FC8
 330
 17
 100
@@ -107713,13 +115435,13 @@ AcDbEntity
 100
 AcDbLine
  10
-650530.0
+650430.0
  20
 36400.0
  30
 0.0
  11
-688950.0
+688850.0
  21
 36400.0
  31
@@ -107727,7 +115449,7 @@ AcDbLine
   0
 CIRCLE
   5
-E9D
+FC9
 330
 17
 100
@@ -107737,7 +115459,7 @@ AcDbEntity
 100
 AcDbCircle
  10
-650080.0
+649980.0
  20
 36400.0
  30
@@ -107747,7 +115469,7 @@ AcDbCircle
   0
 TEXT
   5
-E9E
+FCA
 330
 17
 100
@@ -107757,7 +115479,7 @@ AcDbEntity
 100
 AcDbText
  10
-650080.0
+649980.0
  20
 36400.0
  30
@@ -107771,7 +115493,7 @@ AcDbText
  72
 1
  11
-650080.0
+649980.0
  21
 36400.0
  31
@@ -107783,7 +115505,7 @@ AcDbText
   0
 LINE
   5
-E9F
+FCB
 330
 17
 100
@@ -107793,13 +115515,13 @@ AcDbEntity
 100
 AcDbLine
  10
-650530.0
+650430.0
  20
 42400.0
  30
 0.0
  11
-688950.0
+688850.0
  21
 42400.0
  31
@@ -107807,7 +115529,7 @@ AcDbLine
   0
 CIRCLE
   5
-EA0
+FCC
 330
 17
 100
@@ -107817,7 +115539,7 @@ AcDbEntity
 100
 AcDbCircle
  10
-650080.0
+649980.0
  20
 42400.0
  30
@@ -107827,7 +115549,7 @@ AcDbCircle
   0
 TEXT
   5
-EA1
+FCD
 330
 17
 100
@@ -107837,7 +115559,7 @@ AcDbEntity
 100
 AcDbText
  10
-650080.0
+649980.0
  20
 42400.0
  30
@@ -107851,7 +115573,7 @@ AcDbText
  72
 1
  11
-650080.0
+649980.0
  21
 42400.0
  31
@@ -107863,7 +115585,7 @@ AcDbText
   0
 DIMENSION
   5
-EA2
+FCE
 330
 17
 100
@@ -107875,19 +115597,19 @@ AcDbDimension
 280
 0
   2
-*D25
+*D33
   3
 Размер_100
  10
-652500.0
+652400.0
  20
-15970.0
+15800.0
  30
 0.0
  11
-670500.0
+670400.0
  21
-16215.0
+16045.0
  31
 0.0
  70
@@ -107899,13 +115621,13 @@ AcDbDimension
 100
 AcDbAlignedDimension
  13
-652500.0
+652400.0
  23
 18000.0
  33
 0.0
  14
-688500.0
+688400.0
  24
 18000.0
  34
@@ -107917,7 +115639,7 @@ AcDbRotatedDimension
   0
 DIMENSION
   5
-EB1
+FDD
 330
 17
 100
@@ -107929,17 +115651,17 @@ AcDbDimension
 280
 0
   2
-*D26
+*D34
   3
 Размер_100
  10
-648250.0
+648350.0
  20
 18000.0
  30
 0.0
  11
-648005.0
+648105.0
  21
 30200.0
  31
@@ -107953,13 +115675,13 @@ AcDbDimension
 100
 AcDbAlignedDimension
  13
-652500.0
+652400.0
  23
 18000.0
  33
 0.0
  14
-652500.0
+652400.0
  24
 42400.0
  34
@@ -107971,7 +115693,7 @@ AcDbRotatedDimension
   0
 LWPOLYLINE
   5
-EC0
+FEC
 330
 17
 100
@@ -107985,361 +115707,25 @@ AcDbPolyline
  70
 1
  10
-652500.0
+652400.0
  20
 18000.0
  10
-688500.0
+688400.0
  20
 18000.0
  10
-688500.0
+688400.0
  20
 30000.0
  10
-652500.0
+652400.0
  20
 30000.0
   0
-LINE
-  5
-EC1
-330
-17
-100
-AcDbEntity
-  8
-Разрезы
-100
-AcDbLine
- 10
-652500.0
- 20
-24000.0
- 30
-0.0
- 11
-688500.0
- 21
-24000.0
- 31
-0.0
-  0
-LINE
-  5
-EC2
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbLine
- 10
-658500.0
- 20
-23400.0
- 30
-0.0
- 11
-658500.0
- 21
-19800.0
- 31
-0.0
-  0
 LWPOLYLINE
   5
-EC3
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-658180.0
- 20
-20350.0
- 10
-658500.0
- 20
-19800.0
- 10
-658820.0
- 20
-20350.0
-  0
-LINE
-  5
-EC4
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbLine
- 10
-658500.0
- 20
-24600.0
- 30
-0.0
- 11
-658500.0
- 21
-28200.0
- 31
-0.0
-  0
-LWPOLYLINE
-  5
-EC5
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-658180.0
- 20
-27650.0
- 10
-658500.0
- 20
-28200.0
- 10
-658820.0
- 20
-27650.0
-  0
-LINE
-  5
-EC6
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbLine
- 10
-670500.0
- 20
-23400.0
- 30
-0.0
- 11
-670500.0
- 21
-19800.0
- 31
-0.0
-  0
-LWPOLYLINE
-  5
-EC7
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-670180.0
- 20
-20350.0
- 10
-670500.0
- 20
-19800.0
- 10
-670820.0
- 20
-20350.0
-  0
-LINE
-  5
-EC8
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbLine
- 10
-670500.0
- 20
-24600.0
- 30
-0.0
- 11
-670500.0
- 21
-28200.0
- 31
-0.0
-  0
-LWPOLYLINE
-  5
-EC9
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-670180.0
- 20
-27650.0
- 10
-670500.0
- 20
-28200.0
- 10
-670820.0
- 20
-27650.0
-  0
-LINE
-  5
-ECA
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbLine
- 10
-682500.0
- 20
-23400.0
- 30
-0.0
- 11
-682500.0
- 21
-19800.0
- 31
-0.0
-  0
-LWPOLYLINE
-  5
-ECB
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-682180.0
- 20
-20350.0
- 10
-682500.0
- 20
-19800.0
- 10
-682820.0
- 20
-20350.0
-  0
-LINE
-  5
-ECC
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbLine
- 10
-682500.0
- 20
-24600.0
- 30
-0.0
- 11
-682500.0
- 21
-28200.0
- 31
-0.0
-  0
-LWPOLYLINE
-  5
-ECD
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-682180.0
- 20
-27650.0
- 10
-682500.0
- 20
-28200.0
- 10
-682820.0
- 20
-27650.0
-  0
-LWPOLYLINE
-  5
-ECE
+FED
 330
 17
 100
@@ -108353,785 +115739,533 @@ AcDbPolyline
  70
 1
  10
-652500.0
+652530.0
  20
-30400.0
+18130.0
  10
-688500.0
+688270.0
  20
-30400.0
+18130.0
  10
-688500.0
+688270.0
  20
-42400.0
+29870.0
  10
-652500.0
+652530.0
  20
-42400.0
+29870.0
   0
-LINE
+SOLID
   5
-ECF
+FEE
 330
 17
 100
 AcDbEntity
   8
-Разрезы
+Конёк
 100
-AcDbLine
+AcDbTrace
  10
-652500.0
+652400.0
  20
-36400.0
+23943.0
  30
 0.0
  11
-688500.0
+688400.0
  21
-36400.0
+23943.0
  31
 0.0
-  0
-LINE
-  5
-ED0
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbLine
- 10
-658500.0
- 20
-35800.0
- 30
+ 12
+652400.0
+ 22
+24057.0
+ 32
 0.0
- 11
-658500.0
- 21
-32200.0
- 31
-0.0
-  0
-LWPOLYLINE
-  5
-ED1
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-658180.0
- 20
-32750.0
- 10
-658500.0
- 20
-32200.0
- 10
-658820.0
- 20
-32750.0
-  0
-LINE
-  5
-ED2
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbLine
- 10
-658500.0
- 20
-37000.0
- 30
-0.0
- 11
-658500.0
- 21
-40600.0
- 31
-0.0
-  0
-LWPOLYLINE
-  5
-ED3
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-658180.0
- 20
-40050.0
- 10
-658500.0
- 20
-40600.0
- 10
-658820.0
- 20
-40050.0
-  0
-LINE
-  5
-ED4
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbLine
- 10
-670500.0
- 20
-35800.0
- 30
-0.0
- 11
-670500.0
- 21
-32200.0
- 31
-0.0
-  0
-LWPOLYLINE
-  5
-ED5
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-670180.0
- 20
-32750.0
- 10
-670500.0
- 20
-32200.0
- 10
-670820.0
- 20
-32750.0
-  0
-LINE
-  5
-ED6
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbLine
- 10
-670500.0
- 20
-37000.0
- 30
-0.0
- 11
-670500.0
- 21
-40600.0
- 31
-0.0
-  0
-LWPOLYLINE
-  5
-ED7
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-670180.0
- 20
-40050.0
- 10
-670500.0
- 20
-40600.0
- 10
-670820.0
- 20
-40050.0
-  0
-LINE
-  5
-ED8
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbLine
- 10
-682500.0
- 20
-35800.0
- 30
-0.0
- 11
-682500.0
- 21
-32200.0
- 31
-0.0
-  0
-LWPOLYLINE
-  5
-ED9
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-682180.0
- 20
-32750.0
- 10
-682500.0
- 20
-32200.0
- 10
-682820.0
- 20
-32750.0
-  0
-LINE
-  5
-EDA
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbLine
- 10
-682500.0
- 20
-37000.0
- 30
-0.0
- 11
-682500.0
- 21
-40600.0
- 31
-0.0
-  0
-LWPOLYLINE
-  5
-EDB
-330
-17
-100
-AcDbEntity
-  8
-Отметки
-100
-AcDbPolyline
- 90
-3
- 70
-0
- 10
-682180.0
- 20
-40050.0
- 10
-682500.0
- 20
-40600.0
- 10
-682820.0
- 20
-40050.0
-  0
-LINE
-  5
-EDC
-330
-17
-100
-AcDbEntity
-  8
-Марки
-100
-AcDbLine
- 10
-652500.0
- 20
-30700.0
- 30
-0.0
- 11
-688500.0
- 21
-30700.0
- 31
+ 13
+688400.0
+ 23
+24057.0
+ 33
 0.0
   0
 TEXT
   5
-EDD
+FEF
 330
 17
 100
 AcDbEntity
   8
-Марки
+Конёк
 100
 AcDbText
  10
-653400.0
+653750.0
  20
-31100.0
- 30
-0.0
- 40
-400.0
-  1
-Водосбор
-  7
-Основной
- 11
-653400.0
- 21
-31100.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-EDE
-330
-17
-100
-AcDbEntity
-  8
-Заголовки
-100
-AcDbText
- 10
-692500.0
- 20
-45500.0
- 30
-0.0
- 40
-660.0
-  1
-Принятые решения
-  7
-Заголовок
- 11
-692500.0
- 21
-45500.0
- 31
-0.0
-100
-AcDbText
-  0
-LINE
-  5
-EDF
-330
-17
-100
-AcDbEntity
-  8
-Рамка
-100
-AcDbLine
- 10
-692500.0
- 20
-45050.0
- 30
-0.0
- 11
-722500.0
- 21
-45050.0
- 31
-0.0
-  0
-TEXT
-  5
-EE0
-330
-17
-100
-AcDbEntity
-  8
-Заголовки
-100
-AcDbText
- 10
-692500.0
- 20
-42700.0
- 30
-0.0
- 40
-590.0
-  1
-Форма покрытия
-  7
-Заголовок
- 11
-692500.0
- 21
-42700.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-EE1
-330
-17
-100
-AcDbEntity
-  8
-Текст
-100
-AcDbText
- 10
-692500.0
- 20
-41640.0
- 30
-0.0
- 40
-455.0
-  1
-По разрезу 2–2 приняты два двускатных участка с перепадом между осями В и Г. Высокое покрытие
-  7
-Основной
- 11
-692500.0
- 21
-41640.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-EE2
-330
-17
-100
-AcDbEntity
-  8
-Текст
-100
-AcDbText
- 10
-692500.0
- 20
-40840.0
- 30
-0.0
- 40
-455.0
-  1
-расположено со стороны оси А.
-  7
-Основной
- 11
-692500.0
- 21
-40840.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-EE3
-330
-17
-100
-AcDbEntity
-  8
-Заголовки
-100
-AcDbText
- 10
-692500.0
- 20
-37540.0
- 30
-0.0
- 40
-590.0
-  1
-Водоотвод
-  7
-Заголовок
- 11
-692500.0
- 21
-37540.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-EE4
-330
-17
-100
-AcDbEntity
-  8
-Текст
-100
-AcDbText
- 10
-692500.0
- 20
-36480.0
- 30
-0.0
- 40
-455.0
-  1
-Стрелки показывают направление стока от продольных коньков. У оси Г условно предусмотрен
-  7
-Основной
- 11
-692500.0
- 21
-36480.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-EE5
-330
-17
-100
-AcDbEntity
-  8
-Текст
-100
-AcDbText
- 10
-692500.0
- 20
-35680.0
- 30
-0.0
- 40
-455.0
-  1
-продольный водосбор с отводом к торцу. Уклоны, выпуски и узел примыкания требуют уточнения.
-  7
-Основной
- 11
-692500.0
- 21
-35680.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-EE6
-330
-17
-100
-AcDbEntity
-  8
-Заголовки
-100
-AcDbText
- 10
-692500.0
- 20
-32380.0
- 30
-0.0
- 40
-590.0
-  1
-Материалы
-  7
-Заголовок
- 11
-692500.0
- 21
-32380.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-EE7
-330
-17
-100
-AcDbEntity
-  8
-Текст
-100
-AcDbText
- 10
-692500.0
- 20
-31320.0
- 30
-0.0
- 40
-455.0
-  1
-По каталогу кровля рулонная по сборным железобетонным плитам покрытия. Число слоёв и состав
-  7
-Основной
- 11
-692500.0
- 21
-31320.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-EE8
-330
-17
-100
-AcDbEntity
-  8
-Текст
-100
-AcDbText
- 10
-692500.0
- 20
-30520.0
- 30
-0.0
- 40
-455.0
-  1
-утепления в схеме не назначены.
-  7
-Основной
- 11
-692500.0
- 21
-30520.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-EE9
-330
-17
-100
-AcDbEntity
-  8
-Текст
-100
-AcDbText
- 10
-646850.0
- 20
-8600.0
+24550.0
  30
 0.0
  40
 470.0
   1
-Учебная реконструкция по каталожным планам и разрезам. Раскладка и конструктивные узлы приняты ориентировочно. Для строительства необходим расчёт.
+КОНЁК
   7
-Основной
+Заголовок
  11
-646850.0
+653750.0
  21
-8600.0
+24550.0
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+FF0
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+657500.0
+ 20
+23150.0
+ 30
+0.0
+ 11
+657500.0
+ 21
+19200.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+FF1
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+657257.0
+ 20
+19740.0
+ 10
+657500.0
+ 20
+19200.0
+ 10
+657743.0
+ 20
+19740.0
+  0
+LINE
+  5
+FF2
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+657500.0
+ 20
+24850.0
+ 30
+0.0
+ 11
+657500.0
+ 21
+28800.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+FF3
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+657743.0
+ 20
+28260.0
+ 10
+657500.0
+ 20
+28800.0
+ 10
+657257.0
+ 20
+28260.0
+  0
+LINE
+  5
+FF4
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+667900.0
+ 20
+23150.0
+ 30
+0.0
+ 11
+667900.0
+ 21
+19200.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+FF5
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+667657.0
+ 20
+19740.0
+ 10
+667900.0
+ 20
+19200.0
+ 10
+668143.0
+ 20
+19740.0
+  0
+LINE
+  5
+FF6
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+667900.0
+ 20
+24850.0
+ 30
+0.0
+ 11
+667900.0
+ 21
+28800.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+FF7
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+668143.0
+ 20
+28260.0
+ 10
+667900.0
+ 20
+28800.0
+ 10
+667657.0
+ 20
+28260.0
+  0
+LINE
+  5
+FF8
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+679100.0
+ 20
+23150.0
+ 30
+0.0
+ 11
+679100.0
+ 21
+19200.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+FF9
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+678857.0
+ 20
+19740.0
+ 10
+679100.0
+ 20
+19200.0
+ 10
+679343.0
+ 20
+19740.0
+  0
+LINE
+  5
+FFA
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+679100.0
+ 20
+24850.0
+ 30
+0.0
+ 11
+679100.0
+ 21
+28800.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+FFB
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+679343.0
+ 20
+28260.0
+ 10
+679100.0
+ 20
+28800.0
+ 10
+678857.0
+ 20
+28260.0
+  0
+LINE
+  5
+FFC
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+684900.0
+ 20
+23150.0
+ 30
+0.0
+ 11
+684900.0
+ 21
+19200.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+FFD
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+684657.0
+ 20
+19740.0
+ 10
+684900.0
+ 20
+19200.0
+ 10
+685143.0
+ 20
+19740.0
+  0
+LINE
+  5
+FFE
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+684900.0
+ 20
+24850.0
+ 30
+0.0
+ 11
+684900.0
+ 21
+28800.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+FFF
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+685143.0
+ 20
+28260.0
+ 10
+684900.0
+ 20
+28800.0
+ 10
+684657.0
+ 20
+28260.0
+  0
+TEXT
+  5
+1000
+330
+17
+100
+AcDbEntity
+  8
+Заголовки
+100
+AcDbText
+ 10
+659300.0
+ 20
+26700.0
+ 30
+0.0
+ 40
+470.0
+  1
+ВЫСОКОЕ ПОКРЫТИЕ
+  7
+Заголовок
+ 11
+659300.0
+ 21
+26700.0
  31
 0.0
 100
@@ -109139,7 +116273,1811 @@ AcDbText
   0
 LWPOLYLINE
   5
-EEA
+1001
+330
+17
+100
+AcDbEntity
+  8
+Фасады
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+652400.0
+ 20
+30400.0
+ 10
+688400.0
+ 20
+30400.0
+ 10
+688400.0
+ 20
+42400.0
+ 10
+652400.0
+ 20
+42400.0
+  0
+LWPOLYLINE
+  5
+1002
+330
+17
+100
+AcDbEntity
+  8
+Фасады
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+652530.0
+ 20
+30530.0
+ 10
+688270.0
+ 20
+30530.0
+ 10
+688270.0
+ 20
+42270.0
+ 10
+652530.0
+ 20
+42270.0
+  0
+SOLID
+  5
+1003
+330
+17
+100
+AcDbEntity
+  8
+Конёк
+100
+AcDbTrace
+ 10
+652400.0
+ 20
+36343.0
+ 30
+0.0
+ 11
+688400.0
+ 21
+36343.0
+ 31
+0.0
+ 12
+652400.0
+ 22
+36457.0
+ 32
+0.0
+ 13
+688400.0
+ 23
+36457.0
+ 33
+0.0
+  0
+TEXT
+  5
+1004
+330
+17
+100
+AcDbEntity
+  8
+Конёк
+100
+AcDbText
+ 10
+653750.0
+ 20
+36950.0
+ 30
+0.0
+ 40
+470.0
+  1
+КОНЁК
+  7
+Заголовок
+ 11
+653750.0
+ 21
+36950.0
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+1005
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+657500.0
+ 20
+35550.0
+ 30
+0.0
+ 11
+657500.0
+ 21
+31600.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+1006
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+657257.0
+ 20
+32140.0
+ 10
+657500.0
+ 20
+31600.0
+ 10
+657743.0
+ 20
+32140.0
+  0
+LINE
+  5
+1007
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+657500.0
+ 20
+37250.0
+ 30
+0.0
+ 11
+657500.0
+ 21
+41200.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+1008
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+657743.0
+ 20
+40660.0
+ 10
+657500.0
+ 20
+41200.0
+ 10
+657257.0
+ 20
+40660.0
+  0
+LINE
+  5
+1009
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+667900.0
+ 20
+35550.0
+ 30
+0.0
+ 11
+667900.0
+ 21
+31600.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+100A
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+667657.0
+ 20
+32140.0
+ 10
+667900.0
+ 20
+31600.0
+ 10
+668143.0
+ 20
+32140.0
+  0
+LINE
+  5
+100B
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+667900.0
+ 20
+37250.0
+ 30
+0.0
+ 11
+667900.0
+ 21
+41200.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+100C
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+668143.0
+ 20
+40660.0
+ 10
+667900.0
+ 20
+41200.0
+ 10
+667657.0
+ 20
+40660.0
+  0
+LINE
+  5
+100D
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+679100.0
+ 20
+35550.0
+ 30
+0.0
+ 11
+679100.0
+ 21
+31600.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+100E
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+678857.0
+ 20
+32140.0
+ 10
+679100.0
+ 20
+31600.0
+ 10
+679343.0
+ 20
+32140.0
+  0
+LINE
+  5
+100F
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+679100.0
+ 20
+37250.0
+ 30
+0.0
+ 11
+679100.0
+ 21
+41200.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+1010
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+679343.0
+ 20
+40660.0
+ 10
+679100.0
+ 20
+41200.0
+ 10
+678857.0
+ 20
+40660.0
+  0
+LINE
+  5
+1011
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+684900.0
+ 20
+35550.0
+ 30
+0.0
+ 11
+684900.0
+ 21
+31600.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+1012
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+684657.0
+ 20
+32140.0
+ 10
+684900.0
+ 20
+31600.0
+ 10
+685143.0
+ 20
+32140.0
+  0
+LINE
+  5
+1013
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+684900.0
+ 20
+37250.0
+ 30
+0.0
+ 11
+684900.0
+ 21
+41200.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+1014
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+685143.0
+ 20
+40660.0
+ 10
+684900.0
+ 20
+41200.0
+ 10
+684657.0
+ 20
+40660.0
+  0
+TEXT
+  5
+1015
+330
+17
+100
+AcDbEntity
+  8
+Заголовки
+100
+AcDbText
+ 10
+659300.0
+ 20
+39100.0
+ 30
+0.0
+ 40
+470.0
+  1
+НИЗКОЕ ПОКРЫТИЕ
+  7
+Заголовок
+ 11
+659300.0
+ 21
+39100.0
+ 31
+0.0
+100
+AcDbText
+  0
+SOLID
+  5
+1016
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbTrace
+ 10
+652400.0
+ 20
+30430.0
+ 30
+0.0
+ 11
+688400.0
+ 21
+30430.0
+ 31
+0.0
+ 12
+652400.0
+ 22
+30600.0
+ 32
+0.0
+ 13
+688400.0
+ 23
+30600.0
+ 33
+0.0
+  0
+LINE
+  5
+1017
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbLine
+ 10
+676900.0
+ 20
+30860.0
+ 30
+0.0
+ 11
+687150.0
+ 21
+30860.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+1018
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+686660.0
+ 20
+30639.5
+ 10
+687150.0
+ 20
+30860.0
+ 10
+686660.0
+ 20
+31080.5
+  0
+TEXT
+  5
+1019
+330
+17
+100
+AcDbEntity
+  8
+Водосбор
+100
+AcDbText
+ 10
+654350.0
+ 20
+31080.0
+ 30
+0.0
+ 40
+440.0
+  1
+Линия водосбора у перепада
+  7
+Основной
+ 11
+654350.0
+ 21
+31080.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+101A
+330
+17
+100
+AcDbEntity
+  8
+Заголовки
+100
+AcDbText
+ 10
+692300.0
+ 20
+49000.0
+ 30
+0.0
+ 40
+660.0
+  1
+Поперечный профиль А–Е
+  7
+Заголовок
+ 11
+692300.0
+ 21
+49000.0
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+101B
+330
+17
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+692300.0
+ 20
+48550.0
+ 30
+0.0
+ 11
+722300.0
+ 21
+48550.0
+ 31
+0.0
+  0
+LINE
+  5
+101C
+330
+17
+100
+AcDbEntity
+  8
+Фасады
+100
+AcDbLine
+ 10
+695400.0
+ 20
+33000.0
+ 30
+0.0
+ 11
+695400.0
+ 21
+41200.0
+ 31
+0.0
+  0
+LINE
+  5
+101D
+330
+17
+100
+AcDbEntity
+  8
+Фасады
+100
+AcDbLine
+ 10
+707400.0
+ 20
+33000.0
+ 30
+0.0
+ 11
+707400.0
+ 21
+41200.0
+ 31
+0.0
+  0
+LINE
+  5
+101E
+330
+17
+100
+AcDbEntity
+  8
+Фасады
+100
+AcDbLine
+ 10
+707800.0
+ 20
+33000.0
+ 30
+0.0
+ 11
+707800.0
+ 21
+36450.0
+ 31
+0.0
+  0
+LINE
+  5
+101F
+330
+17
+100
+AcDbEntity
+  8
+Фасады
+100
+AcDbLine
+ 10
+719800.0
+ 20
+33000.0
+ 30
+0.0
+ 11
+719800.0
+ 21
+36450.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+1020
+330
+17
+100
+AcDbEntity
+  8
+Разрезы
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+695400.0
+ 20
+41000.0
+ 10
+701400.0
+ 20
+42050.0
+ 10
+707400.0
+ 20
+41000.0
+  0
+LWPOLYLINE
+  5
+1021
+330
+17
+100
+AcDbEntity
+  8
+Разрезы
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+695400.0
+ 20
+40790.0
+ 10
+701400.0
+ 20
+41840.0
+ 10
+707400.0
+ 20
+40790.0
+  0
+LWPOLYLINE
+  5
+1022
+330
+17
+100
+AcDbEntity
+  8
+Разрезы
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+707800.0
+ 20
+36250.0
+ 10
+713800.0
+ 20
+37300.0
+ 10
+719800.0
+ 20
+36250.0
+  0
+LWPOLYLINE
+  5
+1023
+330
+17
+100
+AcDbEntity
+  8
+Разрезы
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+707800.0
+ 20
+36040.0
+ 10
+713800.0
+ 20
+37090.0
+ 10
+719800.0
+ 20
+36040.0
+  0
+LINE
+  5
+1024
+330
+17
+100
+AcDbEntity
+  8
+Фасады
+100
+AcDbLine
+ 10
+707400.0
+ 20
+41000.0
+ 30
+0.0
+ 11
+707800.0
+ 21
+36250.0
+ 31
+0.0
+  0
+LINE
+  5
+1025
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbLine
+ 10
+695400.0
+ 20
+33000.0
+ 30
+0.0
+ 11
+719800.0
+ 21
+33000.0
+ 31
+0.0
+  0
+LINE
+  5
+1026
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbLine
+ 10
+695400.0
+ 20
+33000.0
+ 30
+0.0
+ 11
+695400.0
+ 21
+32020.0
+ 31
+0.0
+  0
+CIRCLE
+  5
+1027
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbCircle
+ 10
+695400.0
+ 20
+31580.0
+ 30
+0.0
+ 40
+420.0
+  0
+TEXT
+  5
+1028
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbText
+ 10
+695400.0
+ 20
+31580.0
+ 30
+0.0
+ 40
+365.4
+  1
+А
+  7
+Основной
+ 72
+1
+ 11
+695400.0
+ 21
+31580.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+1029
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbLine
+ 10
+707400.0
+ 20
+33000.0
+ 30
+0.0
+ 11
+706700.0
+ 21
+32020.0
+ 31
+0.0
+  0
+CIRCLE
+  5
+102A
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbCircle
+ 10
+706700.0
+ 20
+31580.0
+ 30
+0.0
+ 40
+420.0
+  0
+TEXT
+  5
+102B
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbText
+ 10
+706700.0
+ 20
+31580.0
+ 30
+0.0
+ 40
+365.4
+  1
+В
+  7
+Основной
+ 72
+1
+ 11
+706700.0
+ 21
+31580.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+102C
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbLine
+ 10
+707800.0
+ 20
+33000.0
+ 30
+0.0
+ 11
+708500.0
+ 21
+32020.0
+ 31
+0.0
+  0
+CIRCLE
+  5
+102D
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbCircle
+ 10
+708500.0
+ 20
+31580.0
+ 30
+0.0
+ 40
+420.0
+  0
+TEXT
+  5
+102E
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbText
+ 10
+708500.0
+ 20
+31580.0
+ 30
+0.0
+ 40
+365.4
+  1
+Г
+  7
+Основной
+ 72
+1
+ 11
+708500.0
+ 21
+31580.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+102F
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbLine
+ 10
+719800.0
+ 20
+33000.0
+ 30
+0.0
+ 11
+719800.0
+ 21
+32020.0
+ 31
+0.0
+  0
+CIRCLE
+  5
+1030
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbCircle
+ 10
+719800.0
+ 20
+31580.0
+ 30
+0.0
+ 40
+420.0
+  0
+TEXT
+  5
+1031
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbText
+ 10
+719800.0
+ 20
+31580.0
+ 30
+0.0
+ 40
+365.4
+  1
+Е
+  7
+Основной
+ 72
+1
+ 11
+719800.0
+ 21
+31580.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+1032
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+697600.0
+ 20
+37650.0
+ 30
+0.0
+ 40
+455.0
+  1
+Высокая часть
+  7
+Основной
+ 11
+697600.0
+ 21
+37650.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1033
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+710700.0
+ 20
+34500.0
+ 30
+0.0
+ 40
+455.0
+  1
+Низкая часть
+  7
+Основной
+ 11
+710700.0
+ 21
+34500.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1034
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbText
+ 10
+692500.0
+ 20
+29300.0
+ 30
+0.0
+ 40
+410.0
+  1
+Профиль схематический. Уклоны показаны условно.
+  7
+Основной
+ 11
+692500.0
+ 21
+29300.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1035
+330
+17
+100
+AcDbEntity
+  8
+Заголовки
+100
+AcDbText
+ 10
+692300.0
+ 20
+25700.0
+ 30
+0.0
+ 40
+660.0
+  1
+Решения по кровле
+  7
+Заголовок
+ 11
+692300.0
+ 21
+25700.0
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+1036
+330
+17
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+692300.0
+ 20
+25250.0
+ 30
+0.0
+ 11
+722300.0
+ 21
+25250.0
+ 31
+0.0
+  0
+TEXT
+  5
+1037
+330
+17
+100
+AcDbEntity
+  8
+Заголовки
+100
+AcDbText
+ 10
+692300.0
+ 20
+23100.0
+ 30
+0.0
+ 40
+590.0
+  1
+Покрытие
+  7
+Заголовок
+ 11
+692300.0
+ 21
+23100.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1038
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+692300.0
+ 20
+22040.0
+ 30
+0.0
+ 40
+455.0
+  1
+Рулонная скатная кровля по сборным железобетонным плитам. Коньки проходят вдоль здания,
+  7
+Основной
+ 11
+692300.0
+ 21
+22040.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1039
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+692300.0
+ 20
+21240.0
+ 30
+0.0
+ 40
+455.0
+  1
+параллельно осям А и Е.
+  7
+Основной
+ 11
+692300.0
+ 21
+21240.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+103A
+330
+17
+100
+AcDbEntity
+  8
+Заголовки
+100
+AcDbText
+ 10
+692300.0
+ 20
+18840.0
+ 30
+0.0
+ 40
+590.0
+  1
+Перепад В–Г
+  7
+Заголовок
+ 11
+692300.0
+ 21
+18840.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+103B
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+692300.0
+ 20
+17780.0
+ 30
+0.0
+ 40
+455.0
+  1
+Принят по разрезу 2–2. Синие стрелки показывают направление стока по скатам. Для низкой части у
+  7
+Основной
+ 11
+692300.0
+ 21
+17780.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+103C
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+692300.0
+ 20
+16980.0
+ 30
+0.0
+ 40
+455.0
+  1
+высокой стены условно показан сбор воды с отводом к оси 7.
+  7
+Основной
+ 11
+692300.0
+ 21
+16980.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+103D
+330
+17
+100
+AcDbEntity
+  8
+Заголовки
+100
+AcDbText
+ 10
+692300.0
+ 20
+14580.0
+ 30
+0.0
+ 40
+590.0
+  1
+Уточнение проекта
+  7
+Заголовок
+ 11
+692300.0
+ 21
+14580.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+103E
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+692300.0
+ 20
+13520.0
+ 30
+0.0
+ 40
+455.0
+  1
+Уклоны, сечение водосбора и узлы выпусков назначают по расчёту. Контуры и водоотвод показаны для
+  7
+Основной
+ 11
+692300.0
+ 21
+13520.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+103F
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+692300.0
+ 20
+12720.0
+ 30
+0.0
+ 40
+455.0
+  1
+курсовой.
+  7
+Основной
+ 11
+692300.0
+ 21
+12720.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1040
+330
+17
+100
+AcDbEntity
+  8
+Размеры
+100
+AcDbText
+ 10
+648200.0
+ 20
+8800.0
+ 30
+0.0
+ 40
+475.0
+  1
+Размеры по осям — 36 000 × 24 400 мм. Между осями В и Г — 400 мм.
+  7
+Основной
+ 11
+648200.0
+ 21
+8800.0
+ 31
+0.0
+100
+AcDbText
+  0
+LWPOLYLINE
+  5
+1041
 330
 17
 100
@@ -109171,7 +118109,7 @@ AcDbPolyline
   0
 TEXT
   5
-EEB
+1042
 330
 17
 100
@@ -109203,7 +118141,7 @@ AcDbText
   0
 TEXT
   5
-EEC
+1043
 330
 17
 100
@@ -109235,7 +118173,7 @@ AcDbText
   0
 TEXT
   5
-EED
+1044
 330
 17
 100
@@ -109269,7 +118207,7 @@ AcDbText
   0
 TEXT
   5
-EEE
+1045
 330
 17
 100
@@ -109303,7 +118241,7 @@ AcDbText
   0
 LINE
   5
-EEF
+1046
 330
 17
 100
@@ -109327,7 +118265,7 @@ AcDbLine
   0
 LINE
   5
-EF0
+1047
 330
 17
 100
@@ -109351,7 +118289,7 @@ AcDbLine
   0
 TEXT
   5
-EF1
+1048
 330
 17
 100
@@ -109383,7 +118321,7 @@ AcDbText
   0
 TEXT
   5
-EF2
+1049
 330
 17
 100
@@ -109415,7 +118353,7 @@ AcDbText
   0
 TEXT
   5
-EF3
+104A
 330
 17
 100
@@ -109449,7 +118387,7 @@ AcDbText
   0
 TEXT
   5
-EF4
+104B
 330
 17
 100
@@ -109481,7 +118419,7 @@ AcDbText
   0
 LINE
   5
-EFB
+1052
 330
 17
 100
@@ -109505,7 +118443,7 @@ AcDbLine
   0
 TEXT
   5
-EFC
+1053
 330
 17
 100
@@ -109537,7 +118475,7 @@ AcDbText
   0
 LINE
   5
-EFD
+1054
 330
 17
 100
@@ -109561,7 +118499,7 @@ AcDbLine
   0
 CIRCLE
   5
-EFE
+1055
 330
 17
 100
@@ -109581,7 +118519,7 @@ AcDbCircle
   0
 TEXT
   5
-EFF
+1056
 330
 17
 100
@@ -109617,7 +118555,7 @@ AcDbText
   0
 LINE
   5
-F00
+1057
 330
 17
 100
@@ -109641,7 +118579,7 @@ AcDbLine
   0
 CIRCLE
   5
-F01
+1058
 330
 17
 100
@@ -109661,7 +118599,7 @@ AcDbCircle
   0
 TEXT
   5
-F02
+1059
 330
 17
 100
@@ -109697,7 +118635,7 @@ AcDbText
   0
 LINE
   5
-F03
+105A
 330
 17
 100
@@ -109721,7 +118659,7 @@ AcDbLine
   0
 CIRCLE
   5
-F04
+105B
 330
 17
 100
@@ -109741,7 +118679,7 @@ AcDbCircle
   0
 TEXT
   5
-F05
+105C
 330
 17
 100
@@ -109777,7 +118715,7 @@ AcDbText
   0
 LINE
   5
-F06
+105D
 330
 17
 100
@@ -109801,7 +118739,7 @@ AcDbLine
   0
 CIRCLE
   5
-F07
+105E
 330
 17
 100
@@ -109821,7 +118759,7 @@ AcDbCircle
   0
 TEXT
   5
-F08
+105F
 330
 17
 100
@@ -109857,7 +118795,7 @@ AcDbText
   0
 LINE
   5
-F09
+1060
 330
 17
 100
@@ -109881,7 +118819,7 @@ AcDbLine
   0
 CIRCLE
   5
-F0A
+1061
 330
 17
 100
@@ -109901,7 +118839,7 @@ AcDbCircle
   0
 TEXT
   5
-F0B
+1062
 330
 17
 100
@@ -109937,7 +118875,7 @@ AcDbText
   0
 LINE
   5
-F0C
+1063
 330
 17
 100
@@ -109961,7 +118899,7 @@ AcDbLine
   0
 CIRCLE
   5
-F0D
+1064
 330
 17
 100
@@ -109981,7 +118919,7 @@ AcDbCircle
   0
 TEXT
   5
-F0E
+1065
 330
 17
 100
@@ -110017,7 +118955,7 @@ AcDbText
   0
 LINE
   5
-F0F
+1066
 330
 17
 100
@@ -110041,7 +118979,7 @@ AcDbLine
   0
 CIRCLE
   5
-F10
+1067
 330
 17
 100
@@ -110061,7 +118999,7 @@ AcDbCircle
   0
 TEXT
   5
-F11
+1068
 330
 17
 100
@@ -110097,7 +119035,7 @@ AcDbText
   0
 LINE
   5
-F12
+1069
 330
 17
 100
@@ -110121,7 +119059,7 @@ AcDbLine
   0
 CIRCLE
   5
-F13
+106A
 330
 17
 100
@@ -110141,7 +119079,7 @@ AcDbCircle
   0
 TEXT
   5
-F14
+106B
 330
 17
 100
@@ -110177,7 +119115,7 @@ AcDbText
   0
 LINE
   5
-F15
+106C
 330
 17
 100
@@ -110201,7 +119139,7 @@ AcDbLine
   0
 CIRCLE
   5
-F16
+106D
 330
 17
 100
@@ -110221,7 +119159,7 @@ AcDbCircle
   0
 TEXT
   5
-F17
+106E
 330
 17
 100
@@ -110257,7 +119195,7 @@ AcDbText
   0
 LINE
   5
-F18
+106F
 330
 17
 100
@@ -110281,7 +119219,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-F19
+1070
 330
 17
 100
@@ -110309,7 +119247,7 @@ AcDbPolyline
   0
 CIRCLE
   5
-F1A
+1071
 330
 17
 100
@@ -110329,7 +119267,7 @@ AcDbCircle
   0
 TEXT
   5
-F1B
+1072
 330
 17
 100
@@ -110365,7 +119303,7 @@ AcDbText
   0
 LINE
   5
-F1C
+1073
 330
 17
 100
@@ -110389,7 +119327,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-F1D
+1074
 330
 17
 100
@@ -110417,7 +119355,7 @@ AcDbPolyline
   0
 CIRCLE
   5
-F1E
+1075
 330
 17
 100
@@ -110437,7 +119375,7 @@ AcDbCircle
   0
 TEXT
   5
-F1F
+1076
 330
 17
 100
@@ -110473,7 +119411,7 @@ AcDbText
   0
 LINE
   5
-F20
+1077
 330
 17
 100
@@ -110497,7 +119435,7 @@ AcDbLine
   0
 CIRCLE
   5
-F21
+1078
 330
 17
 100
@@ -110517,7 +119455,7 @@ AcDbCircle
   0
 TEXT
   5
-F22
+1079
 330
 17
 100
@@ -110553,7 +119491,7 @@ AcDbText
   0
 LINE
   5
-F23
+107A
 330
 17
 100
@@ -110577,7 +119515,7 @@ AcDbLine
   0
 CIRCLE
   5
-F24
+107B
 330
 17
 100
@@ -110597,7 +119535,7 @@ AcDbCircle
   0
 TEXT
   5
-F25
+107C
 330
 17
 100
@@ -110633,7 +119571,7 @@ AcDbText
   0
 DIMENSION
   5
-F26
+107D
 330
 17
 100
@@ -110645,7 +119583,7 @@ AcDbDimension
 280
 0
   2
-*D27
+*D35
   3
 Размер_100
  10
@@ -110687,7 +119625,7 @@ AcDbRotatedDimension
   0
 DIMENSION
   5
-F35
+108C
 330
 17
 100
@@ -110699,7 +119637,7 @@ AcDbDimension
 280
 0
   2
-*D28
+*D36
   3
 Размер_100
  10
@@ -110741,7 +119679,7 @@ AcDbRotatedDimension
   0
 LWPOLYLINE
   5
-F44
+109B
 330
 17
 100
@@ -110773,7 +119711,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F45
+109C
 330
 17
 100
@@ -110805,7 +119743,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F46
+109D
 330
 17
 100
@@ -110837,7 +119775,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F47
+109E
 330
 17
 100
@@ -110869,7 +119807,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F48
+109F
 330
 17
 100
@@ -110901,7 +119839,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F49
+10A0
 330
 17
 100
@@ -110933,7 +119871,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F4A
+10A1
 330
 17
 100
@@ -110965,7 +119903,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F4B
+10A2
 330
 17
 100
@@ -110997,7 +119935,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F4C
+10A3
 330
 17
 100
@@ -111029,7 +119967,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F4D
+10A4
 330
 17
 100
@@ -111061,7 +119999,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F4E
+10A5
 330
 17
 100
@@ -111093,7 +120031,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F4F
+10A6
 330
 17
 100
@@ -111125,7 +120063,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F50
+10A7
 330
 17
 100
@@ -111157,7 +120095,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F51
+10A8
 330
 17
 100
@@ -111189,7 +120127,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F52
+10A9
 330
 17
 100
@@ -111221,7 +120159,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F53
+10AA
 330
 17
 100
@@ -111253,7 +120191,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F54
+10AB
 330
 17
 100
@@ -111285,7 +120223,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F55
+10AC
 330
 17
 100
@@ -111317,7 +120255,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F56
+10AD
 330
 17
 100
@@ -111349,7 +120287,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F57
+10AE
 330
 17
 100
@@ -111381,7 +120319,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F58
+10AF
 330
 17
 100
@@ -111413,7 +120351,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F59
+10B0
 330
 17
 100
@@ -111445,7 +120383,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F5A
+10B1
 330
 17
 100
@@ -111477,7 +120415,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F5B
+10B2
 330
 17
 100
@@ -111509,7 +120447,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F5C
+10B3
 330
 17
 100
@@ -111541,7 +120479,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F5D
+10B4
 330
 17
 100
@@ -111573,7 +120511,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F5E
+10B5
 330
 17
 100
@@ -111605,7 +120543,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F5F
+10B6
 330
 17
 100
@@ -111637,7 +120575,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F60
+10B7
 330
 17
 100
@@ -111669,7 +120607,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F61
+10B8
 330
 17
 100
@@ -111701,7 +120639,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F62
+10B9
 330
 17
 100
@@ -111733,7 +120671,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F63
+10BA
 330
 17
 100
@@ -111765,7 +120703,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F64
+10BB
 330
 17
 100
@@ -111797,7 +120735,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F65
+10BC
 330
 17
 100
@@ -111829,7 +120767,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F66
+10BD
 330
 17
 100
@@ -111861,7 +120799,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F67
+10BE
 330
 17
 100
@@ -111893,7 +120831,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F68
+10BF
 330
 17
 100
@@ -111925,7 +120863,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F69
+10C0
 330
 17
 100
@@ -111957,7 +120895,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F6A
+10C1
 330
 17
 100
@@ -111989,7 +120927,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F6B
+10C2
 330
 17
 100
@@ -112021,7 +120959,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F6C
+10C3
 330
 17
 100
@@ -112053,7 +120991,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F6D
+10C4
 330
 17
 100
@@ -112085,7 +121023,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F6E
+10C5
 330
 17
 100
@@ -112117,7 +121055,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F6F
+10C6
 330
 17
 100
@@ -112149,7 +121087,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F70
+10C7
 330
 17
 100
@@ -112181,7 +121119,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F71
+10C8
 330
 17
 100
@@ -112213,7 +121151,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F72
+10C9
 330
 17
 100
@@ -112245,7 +121183,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F73
+10CA
 330
 17
 100
@@ -112277,7 +121215,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F74
+10CB
 330
 17
 100
@@ -112309,7 +121247,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F75
+10CC
 330
 17
 100
@@ -112341,7 +121279,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F76
+10CD
 330
 17
 100
@@ -112373,7 +121311,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F77
+10CE
 330
 17
 100
@@ -112405,7 +121343,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F78
+10CF
 330
 17
 100
@@ -112437,7 +121375,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F79
+10D0
 330
 17
 100
@@ -112469,7 +121407,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F7A
+10D1
 330
 17
 100
@@ -112501,7 +121439,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F7B
+10D2
 330
 17
 100
@@ -112533,7 +121471,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F7C
+10D3
 330
 17
 100
@@ -112565,7 +121503,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F7D
+10D4
 330
 17
 100
@@ -112597,7 +121535,7 @@ AcDbPolyline
   0
 TEXT
   5
-F7E
+10D5
 330
 17
 100
@@ -112629,7 +121567,7 @@ AcDbText
   0
 LINE
   5
-F7F
+10D6
 330
 17
 100
@@ -112653,7 +121591,7 @@ AcDbLine
   0
 TEXT
   5
-F80
+10D7
 330
 17
 100
@@ -112685,7 +121623,7 @@ AcDbText
   0
 TEXT
   5
-F81
+10D8
 330
 17
 100
@@ -112717,7 +121655,7 @@ AcDbText
   0
 TEXT
   5
-F82
+10D9
 330
 17
 100
@@ -112749,7 +121687,7 @@ AcDbText
   0
 TEXT
   5
-F83
+10DA
 330
 17
 100
@@ -112781,7 +121719,7 @@ AcDbText
   0
 TEXT
   5
-F84
+10DB
 330
 17
 100
@@ -112813,7 +121751,7 @@ AcDbText
   0
 TEXT
   5
-F85
+10DC
 330
 17
 100
@@ -112845,7 +121783,7 @@ AcDbText
   0
 TEXT
   5
-F86
+10DD
 330
 17
 100
@@ -112877,7 +121815,7 @@ AcDbText
   0
 TEXT
   5
-F87
+10DE
 330
 17
 100
@@ -112909,7 +121847,7 @@ AcDbText
   0
 TEXT
   5
-F88
+10DF
 330
 17
 100
@@ -112941,7 +121879,7 @@ AcDbText
   0
 TEXT
   5
-F89
+10E0
 330
 17
 100
@@ -112973,9 +121911,9 @@ AcDbText
   0
 VIEWPORT
   5
-AB
+FA1
 330
-1B
+F9D
 100
 AcDbEntity
  67
@@ -113077,9 +122015,9 @@ AcDbViewport
   0
 VIEWPORT
   5
-AC
+FA2
 330
-1B
+F9D
 100
 AcDbEntity
  67
@@ -113103,7 +122041,7 @@ AcDbViewport
  69
 3
  12
-42050.0
+686050.0
  22
 29700.0
  13
@@ -113303,15 +122241,15 @@ D16
   3
 07 Перекрытия
 350
-DF0
+DF4
   3
 08 Кровля
 350
-E74
+FA0
   3
 09 Фундаменты
 350
-EF8
+104F
   0
 DICTIONARY
   5
@@ -113725,7 +122663,7 @@ AcDbLayout
  70
 1
  71
-1
+3
  10
 -0.0
  20
@@ -114305,7 +123243,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-F8D
+10E4
   0
 DICTIONARYVAR
   5
@@ -114317,7 +123255,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-09T20:25:44.024749+00:00
+1.4.5 @ 2026-12-09T20:41:25.265667+00:00
   0
 VISUALSTYLE
   5
@@ -115093,7 +124031,7 @@ AcDbLayout
  70
 1
  71
-3
+4
  10
 -0.0
  20
@@ -115221,7 +124159,7 @@ AcDbLayout
  70
 1
  71
-4
+5
  10
 -0.0
  20
@@ -115349,7 +124287,7 @@ AcDbLayout
  70
 1
  71
-5
+6
  10
 -0.0
  20
@@ -115477,7 +124415,7 @@ AcDbLayout
  70
 1
  71
-6
+7
  10
 -0.0
  20
@@ -115605,7 +124543,7 @@ AcDbLayout
  70
 1
  71
-7
+8
  10
 -0.0
  20
@@ -115661,7 +124599,7 @@ D17
   0
 LAYOUT
   5
-DF0
+DF4
 330
 D
 100
@@ -115733,7 +124671,7 @@ AcDbLayout
  70
 1
  71
-8
+2
  10
 -0.0
  20
@@ -115783,13 +124721,13 @@ AcDbLayout
  76
 1
 330
-DED
-331
 DF1
+331
+DF5
   0
 LAYOUT
   5
-E74
+FA0
 330
 D
 100
@@ -115861,7 +124799,7 @@ AcDbLayout
  70
 1
  71
-9
+1
  10
 -0.0
  20
@@ -115911,13 +124849,13 @@ AcDbLayout
  76
 1
 330
-E71
+F9D
 331
-E75
+FA1
   0
 LAYOUT
   5
-EF8
+104F
 330
 D
 100
@@ -115989,7 +124927,7 @@ AcDbLayout
  70
 1
  71
-10
+9
  10
 -0.0
  20
@@ -116039,13 +124977,13 @@ AcDbLayout
  76
 1
 330
-EF5
+104C
 331
-EF9
+1050
   0
 DICTIONARYVAR
   5
-F8D
+10E4
 330
 2D
 100
@@ -116053,7 +124991,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-09T20:25:44.142503+00:00
+1.4.5 @ 2026-12-09T20:41:25.381706+00:00
   0
 ENDSEC
   0
